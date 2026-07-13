@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentazione - StressAware</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Inter:wght@400;600&display=swap');
+
+        :root {
+            --bg: #1E1E2E;
+            --surface: #313244;
+            --text-main: #CDD6F4;
+            --text-muted: #A6ADC8;
+            --accent: #89B4FA; /* Blue */
+            --accent-gradient: linear-gradient(90deg, #89B4FA 0%, #B4BEFE 100%);
+            --success: #A6E3A1;
+            --danger: #F38BA8;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            overflow: hidden;
+        }
+
+        .slider {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            opacity: 0;
+            transition: opacity 0.4s ease-in-out;
+            visibility: hidden;
+            box-sizing: border-box;
+            padding: 5vw 8vw;
+        }
+
+        .slide.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Typography */
+        h1, h2 {
+            font-family: 'Montserrat', sans-serif;
+            text-transform: uppercase;
+            margin: 0;
+            line-height: 1;
+        }
+
+        .title-huge {
+            font-size: 9vw;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-align: center;
+            width: 100%;
+        }
+
+        .title-slide {
+            font-size: 6vw;
+            color: var(--accent);
+            margin-bottom: 2vh;
+            line-height: 0.9;
+        }
+
+        p {
+            font-size: 2.2vw;
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--text-main);
+            margin-top: 15px;
+        }
+
+        /* Layouts */
+        .center-layout {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            text-align: center;
+        }
+
+        .split-layout {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .left-col {
+            width: 55%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .right-col {
+            width: 40%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .horizontal-steps {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: flex-start;
+            width: 100%;
+            margin-top: 8vh;
+        }
+
+        .step {
+            width: 30%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .step-num {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 6vw;
+            color: var(--bg);
+            -webkit-text-stroke: 3px var(--accent);
+            font-weight: 900;
+            margin-bottom: 5px;
+        }
+
+        .step-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2vw;
+            color: var(--text-main);
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            font-size: 1.5vw;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        /* Mockups (Simulazioni visive dell'App) */
+        .mockup-window {
+            width: 100%;
+            background-color: var(--surface);
+            border-radius: 20px;
+            padding: 2vw;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+            border: 2px solid rgba(137, 180, 250, 0.2);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .mockup-header {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+
+        .mockup-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--text-muted);
+        }
+
+        .mockup-textarea {
+            background-color: var(--bg);
+            border-radius: 10px;
+            padding: 1.5vw;
+            font-size: 1.3vw;
+            color: var(--text-muted);
+            min-height: 100px;
+            font-weight: 400;
+        }
+
+        .mockup-bar {
+            height: 15px;
+            border-radius: 8px;
+            background: linear-gradient(90deg, var(--success) 0%, var(--danger) 100%);
+            width: 100%;
+        }
+
+        .mockup-card {
+            background-color: var(--bg);
+            border-radius: 10px;
+            padding: 1.5vw;
+            border-left: 5px solid var(--accent);
+        }
+
+        .controls {
+            position: fixed;
+            bottom: 2vw;
+            right: 2vw;
+            z-index: 10;
+        }
+
+        .btn {
+            background: transparent;
+            border: 2px solid var(--accent);
+            color: var(--accent);
+            border-radius: 50%;
+            width: 4vw;
+            height: 4vw;
+            font-size: 2vw;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+        .btn:hover {
+            background: var(--accent);
+            color: var(--bg);
+        }
+
+        /* Regole per l'esportazione in PDF (Ctrl + P) */
+        @media print {
+            @page { 
+                size: landscape; 
+                margin: 0; 
+            }
+            body {
+                overflow: visible !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+            .slider {
+                height: auto !important;
+                display: block !important;
+            }
+            .slide {
+                position: relative !important;
+                opacity: 1 !important;
+                visibility: visible !important;
+                page-break-after: always !important;
+                break-after: page !important;
+                height: 100vh !important;
+            }
+            .controls {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slider" id="slider">
+
+        <!-- Slide 1: Titolo Centrale (Come la slide 1 dell'esempio) -->
+        <div class="slide active center-layout">
+            <h1 class="title-huge">STRESSAWARE</h1>
+            <p style="color: var(--accent); font-size: 2.5vw; margin-top: -1vh;">L'ASSISTENTE EMOTIVO</p>
+            <div style="margin-top: 10vh;">
+                <p style="font-size: 1.5vw; color: var(--text-muted); font-weight: 400;">Sistemi ad Agenti</p>
+                <p style="font-size: 2vw;">Gianluca di Micco</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: Spiegazione (Come la slide "Colleziona Mangiando") -->
+        <div class="slide split-layout">
+            <div class="left-col">
+                <h2 class="title-slide">ANALISI DEI SEGNALI</h2>
+                <p>StressAware è un'applicazione intelligente che ti aiuta a riconoscere e gestire lo stress quotidiano.</p>
+                <p style="font-size: 1.8vw; color: var(--text-muted); font-weight: 400;">Attraverso un'interfaccia rilassante, puoi sfogare i tuoi pensieri: i nostri agenti valuteranno le tue emozioni per fornirti supporto mirato.</p>
+            </div>
+            <div class="right-col">
+                <div class="mockup-window">
+                    <div class="mockup-header">
+                        <div class="mockup-dot"></div><div class="mockup-dot"></div><div class="mockup-dot"></div>
+                    </div>
+                    <div class="mockup-textarea">
+                        "Oggi all'università è stata una giornata pesantissima. Ho paura per l'esame..."
+                    </div>
+                    <div class="mockup-bar" style="width: 70%;"></div>
+                    <div style="font-size: 1.2vw; text-align: right; font-weight: bold; color: var(--danger);">Stress: ALTO</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Come Funziona (Come la slide "Come Funziona" 1, 2, 3) -->
+        <div class="slide center-layout" style="justify-content: flex-start;">
+            <h2 class="title-slide" style="text-align: center; font-size: 5vw;">FEEDBACK PERSONALIZZATO</h2>
+            
+            <div class="horizontal-steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <div class="step-title">SCRIVI</div>
+                    <p>Scrivi liberamente un testo descrivendo la tua giornata.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <div class="step-title">ANALIZZA</div>
+                    <p>Gli Agenti valutano le parole chiave e il livello di stress.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <div class="step-title">RICEVI AIUTO</div>
+                    <p>Ottieni un consiglio testuale e vocale personalizzato.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Analisi Profonda -->
+        <div class="slide split-layout">
+            <div class="left-col">
+                <h2 class="title-slide" style="font-size: 5vw;">INDICATORI LINGUISTICI</h2>
+                <p>Non solo numeri, ma contesti.</p>
+                <p style="font-size: 1.6vw; color: var(--text-muted); font-weight: 400;">L'algoritmo elabora le frasi calcolando uno <b>Score Algebrico</b> (es. "esame" +2, "felice" -5). Inoltre, classifica i tuoi pensieri in <b>Categorie Specifiche</b> come: <span style="color:var(--accent);">Lavoro, Università, Ansia, Fatica</span> o <span style="color:var(--accent);">Clima</span>. Riconosce anche le negazioni logiche per non sbagliare mai ("<i>Non sto male</i>")!</p>
+            </div>
+            <div class="right-col">
+                <div class="mockup-window">
+                    <h3 style="margin:0; font-family:'Montserrat'; color:var(--text-main); font-size: 1.8vw;">ANALISI LESSICALE</h3>
+                    <div class="mockup-card" style="border-color: var(--accent); margin-top: 15px;">
+                        <b style="font-size: 1.2vw;">Token: "esame"</b><br>
+                        <span style="font-size:1vw; color:var(--text-muted);">Valore Base: +2 | Categoria: UNIVERSITY</span>
+                    </div>
+                    <div class="mockup-card" style="border-color: var(--danger); margin-top: 10px;">
+                        <b style="font-size: 1.2vw;">Token: "panico"</b><br>
+                        <span style="font-size:1vw; color:var(--text-muted);">Valore Base: +6 | Categoria: ANXIETY</span>
+                    </div>
+                    <div class="mockup-card" style="border-color: var(--success); margin-top: 10px;">
+                        <b style="font-size: 1.2vw;">Modificatore: "non"</b><br>
+                        <span style="font-size:1vw; color:var(--text-muted);">Inverte il peso semantico della frase successiva.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Il Grafico -->
+        <div class="slide split-layout">
+            <div class="left-col">
+                <h2 class="title-slide" style="font-size: 4.5vw;">ANDAMENTO NEL TEMPO</h2>
+                <p>Un'immagine vale mille parole.</p>
+                <p style="font-size: 1.8vw; color: var(--text-muted); font-weight: 400;">StressAware integra un <b>Grafico Dinamico 2D</b> che mappa visivamente le tue curve di stress nel tempo. Individua a colpo d'occhio i tuoi picchi critici e i momenti di tranquillità.</p>
+            </div>
+            <div class="right-col">
+                <div class="mockup-window">
+                    <h3 style="margin:0; font-family:'Montserrat'; color:var(--text-main); font-size: 1.8vw;">ANDAMENTO STRESS</h3>
+                    <svg viewBox="0 0 100 50" style="width: 100%; height: 20vh; margin-top: 20px;">
+                        <!-- Grid -->
+                        <line x1="0" y1="10" x2="100" y2="10" stroke="#313244" stroke-width="0.5" />
+                        <line x1="0" y1="25" x2="100" y2="25" stroke="#313244" stroke-width="0.5" />
+                        <line x1="0" y1="40" x2="100" y2="40" stroke="#313244" stroke-width="0.5" />
+                        
+                        <!-- Line -->
+                        <polyline points="5,45 20,30 40,35 60,15 80,10 95,20" fill="none" stroke="#89B4FA" stroke-width="1.5" />
+                        
+                        <!-- Points -->
+                        <circle cx="5" cy="45" r="1.5" fill="#1E1E2E" stroke="#89B4FA" stroke-width="1" />
+                        <circle cx="20" cy="30" r="1.5" fill="#1E1E2E" stroke="#89B4FA" stroke-width="1" />
+                        <circle cx="40" cy="35" r="1.5" fill="#1E1E2E" stroke="#89B4FA" stroke-width="1" />
+                        <circle cx="60" cy="15" r="1.5" fill="#1E1E2E" stroke="#F38BA8" stroke-width="1" />
+                        <circle cx="80" cy="10" r="1.5" fill="#1E1E2E" stroke="#F38BA8" stroke-width="1" />
+                        <circle cx="95" cy="20" r="1.5" fill="#1E1E2E" stroke="#89B4FA" stroke-width="1" />
+
+                        <!-- Area under the line -->
+                        <polygon points="5,50 5,45 20,30 40,35 60,15 80,10 95,20 95,50" fill="url(#grad)" opacity="0.2" />
+                        <defs>
+                            <linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#89B4FA" />
+                                <stop offset="100%" stop-color="#1E1E2E" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Feature Principale (Come le slide "Missioni" o "Consigli") -->
+        <div class="slide split-layout">
+            <div class="left-col">
+                <h2 class="title-slide">PREVIENI IL BURNOUT</h2>
+                <p>Non si tratta di una singola analisi isolata.</p>
+                <p style="font-size: 1.6vw; color: var(--text-muted); font-weight: 400;">Il sistema analizza lo storico alla ricerca di pattern temporali rigorosi: se rileva <b>4 analisi consecutive</b> con uno score estremo (&ge; 15), fa scattare l'allarme Burnout. Diagnostica anche lo <b>Stress Cronico</b> (es. 5 picchi su 7 giorni) prima che diventi patologico!</p>
+            </div>
+            <div class="right-col">
+                <div class="mockup-window">
+                    <h3 style="margin:0; font-family:'Montserrat'; color:var(--text-main); font-size: 1.8vw;">DASHBOARD</h3>
+                    <div style="display:flex; gap: 10px; margin-top: 20px;">
+                        <div style="flex:1; background:var(--bg); padding:1.5vw; border-radius:10px; text-align:center;">
+                            <div style="font-size:3vw; color:var(--danger); font-weight:bold;">15</div>
+                            <div style="font-size:1vw; color:var(--text-muted);">Score Critico</div>
+                        </div>
+                        <div style="flex:1; background:var(--bg); padding:1.5vw; border-radius:10px; text-align:center;">
+                            <div style="font-size:3vw; color:var(--accent); font-weight:bold;">4</div>
+                            <div style="font-size:1vw; color:var(--text-muted);">Giorni di fila</div>
+                        </div>
+                    </div>
+                    <div class="mockup-card" style="border-color: var(--danger); margin-top: 15px;">
+                        <b style="font-size: 1.2vw;">⚠️ Allarme Burnout</b><br>
+                        <span style="font-size:1vw; color:var(--text-muted); font-weight: 400;">Diagnosi confermata: stress costante &ge; 15.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Tecnologia e Flusso JADE -->
+        <div class="slide split-layout">
+            <div class="left-col">
+                <h2 class="title-slide" style="font-size: 5vw;">ARCHITETTURA JADE</h2>
+                <p>Collaborazione asincrona distribuita.</p>
+                <p style="font-size: 1.5vw; color: var(--text-muted); font-weight: 400;">L'intelligenza è suddivisa in 4 <b>Agenti JADE</b> che comunicano tramite <i>Messaggi ACL</i>. Il <b>GuiAgent</b> raccoglie l'input e lo invia allo <b>StressAnalysisAgent</b>. Dopo aver calcolato lo score testuale, i dati passano al <b>RecommendationAgent</b> per la generazione del consiglio e sintesi vocale. Infine, i risultati si diramano verso il <b>MonitoringAgent</b> per il salvataggio nello storico CSV e tornano alla GUI per l'aggiornamento.</p>
+            </div>
+            <div class="right-col" style="flex-direction: column; gap: 5px;">
+                <div style="width:70%; text-align:center; padding:1vw; background:var(--surface); border-radius:10px; font-weight:bold; color:var(--accent); border:2px dashed var(--accent); font-size: 1.2vw;">GuiAgent</div>
+                <div style="font-size: 1vw; color: var(--text-muted);">&darr; Testo Grezzo (ACL)</div>
+                <div style="width:70%; text-align:center; padding:1vw; background:var(--surface); border-radius:10px; font-weight:bold; font-size: 1.2vw;">StressAnalysisAgent</div>
+                <div style="font-size: 1vw; color: var(--text-muted);">&darr; Score &amp; Categorie (ACL)</div>
+                <div style="width:70%; text-align:center; padding:1vw; background:var(--surface); border-radius:10px; font-weight:bold; font-size: 1.2vw;">RecommendationAgent</div>
+                <div style="display:flex; justify-content:space-around; width:70%; font-size: 1.2vw; color: var(--text-muted);">
+                    <div>&swarr;</div>
+                    <div>&searr;</div>
+                </div>
+                <div style="display:flex; gap:10px; width:100%;">
+                    <div style="flex:1; text-align:center; padding:1vw; background:var(--bg); border: 1px dashed var(--danger); border-radius:10px; font-weight:bold; font-size: 1vw;">MonitoringAgent<br><span style="font-weight:normal; font-size:0.8vw; color:var(--text-muted);">Storage CSV</span></div>
+                    <div style="flex:1; text-align:center; padding:1vw; background:var(--bg); border: 1px dashed var(--success); border-radius:10px; font-weight:bold; font-size: 1vw; color:var(--success);">GuiAgent<br><span style="font-weight:normal; font-size:0.8vw; color:var(--text-muted);">Visualizza Risultato</span></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Grazie (Come la slide finale) -->
+        <div class="slide center-layout">
+            <h1 class="title-huge" style="font-size: 12vw;">GRAZIE!</h1>
+            <p style="font-size: 3vw; margin-top: 2vh; color: var(--text-main);">GIANLUCA DI MICCO</p>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <button class="btn" onclick="prevSlide()">&#8592;</button>
+        <button class="btn" onclick="nextSlide()">&#8594;</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+
+        function updateSlide() {
+            slides.forEach((slide, index) => {
+                slide.classList.remove('active');
+                if (index === currentSlide) {
+                    slide.classList.add('active');
+                }
+            });
+        }
+
+        function nextSlide() {
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                updateSlide();
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 0) {
+                currentSlide--;
+                updateSlide();
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === 'Space') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                prevSlide();
+            }
+        });
+    </script>
+</body>
+</html>

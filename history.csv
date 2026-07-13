@@ -1,0 +1,1027 @@
+timestamp,score,level,category,text,advice
+2026-07-12 16:17:20,0,BASSO,POSITIVE,Oggi è la mia giornata preferita!,"Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+"
+2026-07-12 16:17:20,0,BASSO,POSITIVE,"Ho vinto al concorso, sono felicissimo!","Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+  - Congratulazioni per il tuo risultato!
+
+"
+2026-07-12 16:17:20,0,BASSO,POSITIVE,Ho passato l'esame con il massimo dei voti!,"Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+  - Congratulazioni per il tuo risultato!
+
+"
+2026-07-12 16:17:20,0,BASSO,POSITIVE,"Stasera cena con gli amici, sono contento!","Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+"
+2026-07-12 16:17:20,0,BASSO,POSITIVE,Ho fatto una lunga corsa e mi sono sentito benissimo.,"Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+"
+2026-07-12 16:17:20,10,ALTO,CLIMATE,"Fa troppo caldo oggi, non ce la faccio più!","Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+"
+2026-07-12 16:17:20,10,ALTO,CLIMATE,"Afa insopportabile, mi sento male.","Consiglio per il clima:
+  - Idratati regolarmente con acqua fresca (circa 2 litri al giorno)
+  - Resta in luoghi freschi, evita l'esposizione diretta al sole nelle ore più calde
+  - Indossa abiti leggeri e traspiranti
+
+"
+2026-07-12 16:17:20,8,ALTO,CLIMATE,"Fa freddo e umido, non mi sento bene.","Consiglio per il clima:
+  - Copriti bene a strati e indossa abiti caldi
+  - Bevi bevande calde (tisane, thè) per riscaldarti
+  - Assicurati che la stanza sia a una temperatura confortevole
+  - Usa un deumidificatore se l'umidità è troppo elevata
+  - Indossa abiti che permettano alla pelle di respirare
+
+"
+2026-07-12 16:17:20,8,ALTO,CLIMATE,"Gelo terribile oggi, non posso uscire!","Consiglio per il clima:
+  - Copriti bene a strati e indossa abiti caldi
+  - Bevi bevande calde (tisane, thè) per riscaldarti
+  - Assicurati che la stanza sia a una temperatura confortevole
+
+"
+2026-07-12 16:17:20,8,ALTO,CLIMATE,"Pioggia che non finisce, è terribile!","Consiglio per il clima:
+  - Assicurati di avere indumenti asciutti a disposizione
+  - Una volta a casa, asciugati bene per evitare raffreddori
+
+"
+2026-07-12 16:17:20,1,BASSO,CLIMATE,"Neve abbondante, devo stare a casa.","Consiglio per il clima:
+  - Indossa scarpe antiscivolo e copriti bene
+  - Evita spostamenti non necessari se la strada è scivolosa
+
+"
+2026-07-12 16:17:20,0,BASSO,POSITIVE,"Clima perfetto oggi, sono felicissimo!","Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+"
+2026-07-12 16:17:20,0,BASSO,POSITIVE,Giornata soleggiata e bella.,"Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,Ho un esame domani e non ho studiato niente!,"Consiglio per lo studio:
+  - Usa la tecnica del Pomodoro: 25 minuti di studio, 5 minuti di pausa
+  - Dividi gli argomenti in piccoli passaggi gestibili
+  - Se possibile, organizza un gruppo di studio con amici
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Sessione d'esami terribile, sono stressato!","Consiglio per la sessione:
+  - Non cercare di fare tutto: seleziona le priorità vere per questa sessione
+  - Ricorda che accettare un voto più basso a volte salva la salute mentale
+  - Fai pause tattiche: studiare 15 ore al giorno riduce solo il rendimento
+
+"
+2026-07-12 16:17:20,9,ALTO,UNIVERSITY,"Non ho passato l'esame, devo rifarlo.","Consiglio per l'esame:
+  - Non definirti per un singolo voto, è solo un momento
+  - Analizza gli errori per capire dove hai sbagliato e come migliorare
+  - Parla con il professore per chiedere chiarimenti o consigli
+
+"
+2026-07-12 16:17:20,7,MEDIO,UNIVERSITY,"Ho preso un voto basso, sono deluso.","Consiglio per l'esame:
+  - Non definirti per un singolo voto, è solo un momento
+  - Analizza gli errori per capire dove hai sbagliato e come migliorare
+  - Parla con il professore per chiedere chiarimenti o consigli
+
+"
+2026-07-12 16:17:20,9,ALTO,UNIVERSITY,"Prova intermedia domani, sono nervoso.","Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+Livello di stress alto:
+  - Valuta una pausa immediata di almeno 15-30 minuti
+  - Se possibile, allontanati dalla situazione stressante
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Materia impossibile, non capisco niente!","Consiglio per la materia:
+  - Chiedi aiuto ai compagni o al professore, nessuno nasce esperto
+  - Prova a studiare con un gruppo di studio
+  - Usa risorse aggiuntive: video online, libri, appunti di altri studenti
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Progetto di gruppo stressante, devo fare tutto io!","Consiglio per i lavori di gruppo:
+  - Definite ruoli e scadenze chiare per ogni membro del gruppo fin da subito
+  - Se qualcuno non collabora, affronta il problema apertamente ma con calma
+  - Ricorda che imparare a collaborare è importante quanto l'argomento stesso
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Tesi che non va avanti, sono bloccato.","Consiglio per la tesi:
+  - Parla subito con il tuo relatore per chiarire le difficoltà
+  - Dividi il lavoro in piccoli obiettivi invece di pensare a tutto insieme
+  - Prendi un piccolo passo ogni giorno, anche 30 minuti
+
+"
+2026-07-12 16:17:20,7,MEDIO,UNIVERSITY,"Relatore che non mi aiuta, sono frustrato.","Consiglio per la tesi:
+  - Prova a contattare il relatore con un messaggio specifico e chiaro
+  - Chiedi un appuntamento per discutere i tuoi dubbi
+  - Se possibile, chiedi aiuto anche a un altro professore o tutor
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Fuori corso da anni, non so come fare.","Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+Consiglio per l'università:
+  - Parla con un tutor o con l'ufficio orientamento per organizzare un piano
+  - Concentrati su pochi esami per volta invece di accumularne troppi
+  - Ricorda che molti studenti sono fuori corso, non è una vergogna
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Studio giorno e notte, sono esausto!","Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Troppi compiti, non ho tempo per niente!","Consiglio per la sessione:
+  - Non cercare di fare tutto: seleziona le priorità vere per questa sessione
+  - Ricorda che accettare un voto più basso a volte salva la salute mentale
+  - Fai pause tattiche: studiare 15 ore al giorno riduce solo il rendimento
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,Esame orale che mi terrorizza!,"Consiglio per l'esame orale:
+  - Prova a ripetere ad alta voce simulando la situazione d'esame
+  - Fai esercizi di respirazione profonda prima di parlare
+  - Ricorda che una scena muta può capitare a tutti, non definisce la tua intelligenza
+
+"
+2026-07-12 16:17:20,7,MEDIO,UNIVERSITY,"Slides non sufficienti, non so come studiare.","Consiglio per lo studio:
+  - Chiedi agli amici/compagni di condividere i loro appunti
+  - Chiedi al professore se ci sono materiali aggiuntivi o libri consigliati
+  - Prova a cercare video online che spiegano gli argomenti che non capisci
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Professore severo, ho paura!","Consiglio per il professore:
+  - Ricorda che il professore è lì per insegnarti, non per spaventarti
+  - Prova a fare una domanda o chiedere un chiarimento, spesso è meno severo di quanto sembra
+  - Parla con i tuoi compagni, probabilmente hanno le stesse tue sensazioni
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Lavoro stressante, non ce la faccio più!","Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Carico di lavoro eccessivo, sono sopraffatto!","Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+Consiglio per il lavoro:
+  - Parla con il tuo capo per spiegare che hai troppe cose da fare
+  - Priorizza i compiti più urgenti e importanti
+  - Non esitare a chiedere aiuto ai colleghi se puoi
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Straordinari continui, sono esausto!","Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+Consiglio per gli straordinari:
+  - Parla con il capo per capire se questa situazione è temporanea o permanente
+  - Ricorda che il riposo è fondamentale per la tua produttività a lungo termine
+  - Se la situazione è insostenibile, valuta alternative
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Scadenza domani, non ho finito il progetto!","Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Scadenze tutte insieme, sto per impazzire!","Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+"
+2026-07-12 16:17:20,8,ALTO,WORK,Capo severo che mi urla contro!,"Consiglio per il capo:
+  - Cerca di comunicare in modo chiaro e calmo
+  - Se la situazione è insostenibile, parla con il dipartimento HR
+  - Ricorda che il tuo benessere è più importante di un lavoro
+
+Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Litigio con un collega, è stato orribile!","Consiglio per relazioni lavorative:
+  - Prendi del tempo per calmarti prima di parlare
+  - Cerca di essere professionale e rispettoso, anche se sei arrabbiato
+  - Se la situazione è grave, puoi chiedere aiuto al tuo capo o al dipartimento HR
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Ambiente di lavoro tossico, non so come fare!","Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Presentazione importante domani, sono terrorizzato!","Consiglio per la presentazione:
+  - Prepara bene i tuoi punti chiave, più sai più ti sentirai sicuro
+  - Prova a fare una prova generale davanti a uno specchio o a un amico
+  - Ricorda che è normale essere nervosi, spesso è un segno che vuoi fare bene
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Meeting con clienti difficili, sono nervoso!","Consiglio per i clienti difficili:
+  - Prepara bene i punti da discutere prima della riunione
+  - Rimani calmo e professionale, anche se l'altra persona si agita
+  - Prendi appunti per ricordarti i dettagli importanti
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Progetto bloccato, non so come continuare!","Consiglio per il progetto:
+  - Parla con il tuo capo o con i colleghi per chiedere aiuto o chiarimenti
+  - Fai una lista dei passaggi che ti bloccano per affrontarli uno alla volta
+  - A volte prendersi una pausa aiuta a vedere le cose da un'altra prospettiva
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,Riunioni infinite tutta la giornata!,"Consiglio per le riunioni:
+  - Chiedi al tuo capo se è possibile partecipare solo alle riunioni che ti riguardano direttamente
+  - Proponi di limitare la durata delle riunioni o di usare email per alcuni aggiornamenti
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Non sono stato promosso, sono deluso!","Consiglio per la promozione:
+  - Parla con il capo per capire i motivi e cosa puoi migliorare per la prossima volta
+  - Non definirti per una sola opportunità, ce ne saranno altre
+  - Usa questa esperienza per crescere professionalmente
+
+"
+2026-07-12 16:17:20,8,ALTO,WORK,"Stipendio basso, non basta!","Consiglio per lo stipendio:
+  - Se pensi che il tuo stipendio non sia adeguato, prepara un elenco dei tuoi risultati per chiedere un aumento
+  - Valuta anche opportunità di lavoro alternative
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Voglio lasciare il lavoro, sono stressato!","Consiglio per il lavoro:
+  - Prendi tempo per valutare bene le tue opzioni, non prendere decisioni affrettate per lo stress
+  - Parla con qualcuno di cui ti fidi per avere un parere esterno
+  - Se decidi di cambiare, inizia a cercare alternative in modo organizzato
+
+"
+2026-07-12 16:17:20,10,ALTO,GENERIC,"Oggi ho avuto una giornata terribile, non so come farcela.","Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+"
+2026-07-12 16:17:20,10,ALTO,ANGER,"Ho litigato con il mio migliore amico, è stato orribile.","Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+"
+2026-07-12 16:17:20,10,ALTO,GENERIC,"La mia famiglia non mi capisce, mi sento solo.","Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+  - Prova a contattare un amico o una persona di cui ti fidi
+
+"
+2026-07-12 16:17:20,10,ALTO,ANGER,"Ho avuto un conflitto con la mia compagna, mi ha deluso.","Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+"
+2026-07-12 16:17:20,10,ALTO,GENERIC,"Mi sento abbandonato da tutti, è terribile.","Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+  - Ricorda che hai persone a cui puoi rivolgerti e che si preoccupano di te
+  - Se la sensazione persiste, considera di parlare con un professionista
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,Ho perso il treno e adesso sono in ritardo per l'esame!,"Consiglio per la situazione:
+  - Prendi un respiro profondo, puoi solo gestire quello che puoi adesso
+  - Se puoi, avvisa tempestivamente la persona con cui hai l'appuntamento/esame
+  - Concentrati sul prossimo passo invece di pensare a quello che è successo
+
+"
+2026-07-12 16:17:20,10,ALTO,GENERIC,"Coda infinita in autostrada, sto per impazzire!","Consiglio per il trasporto:
+  - Prova a partire 10-15 minuti prima per evitare il rush
+  - Durante il viaggio, ascolta musica rilassante o un podcast
+
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+"
+2026-07-12 16:17:20,9,ALTO,UNIVERSITY,"Oggi studio da 7 ore, non ho più energia per continuare.","Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+"
+2026-07-12 16:17:20,9,ALTO,FATIGUE,"Ho lavorato 12 ore consecutive, sono esausto.","Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+"
+2026-07-12 16:17:20,8,ALTO,WORK,Il capocommenda mi ha caricato di troppe responsabilità!,"Consiglio per le responsabilità:
+  - Impara a dire no quando il carico è eccessivo
+  - Delega compiti quando possibile
+  - Comunica chiaramente i tuoi limiti ai superiori
+  - Ricorda che la qualità è più importante della quantità
+
+"
+2026-07-12 16:17:20,0,BASSO,UNIVERSITY,"Oggi è andato bene, ma domani ho un esame importante.","Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+  - Ricorda di organizzare i tuoi materiali per domani!
+
+"
+2026-07-12 16:17:20,4,MEDIO,UNIVERSITY,"Ho finito tutti i compiti in anticipo, ma sono stanco.","Ottimo lavoro nel completare i tuoi compiti!
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Ho perso il treno, sono in ritardo per l'esame e sono molto frustrato!","Consiglio per la situazione:
+  - Prendi un respiro profondo, puoi solo gestire quello che puoi adesso
+  - Se puoi, avvisa tempestivamente la persona con cui hai l'appuntamento/esame
+  - Concentrati sul prossimo passo invece di pensare a quello che è successo
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Ho litigato con la mia compagna e adesso devo studiare per l'esame, sono esausto!","Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Non ho dormito bene, sono stanco e ho perso l'autobus per il lavoro.","Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+Consiglio per il sonno:
+  - Evita schermi almeno 1-2 ore prima di dormire
+  - Crea una routine serale ripetitiva (es. leggere un libro, tisana calda)
+  - Se il problema persiste per più di 2 settimane, parla con un medico
+
+Consiglio per la situazione:
+  - Prendi un respiro profondo, puoi solo gestire quello che puoi adesso
+  - Se puoi, avvisa tempestivamente la persona con cui hai l'appuntamento/esame
+  - Concentrati sul prossimo passo invece di pensare a quello che è successo
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,Mi sento solo e oggi ho avuto una riunione terribile al lavoro.,"Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+  - Prova a contattare un amico o una persona di cui ti fidi
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Ho studiato per 6 ore, sono stanco e ho avuto un conflitto con il mio amico.","Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,Sono in panico perché ho perso il portafoglio e sono in ritardo per la riunione!,"Consiglio per la situazione:
+  - Prendi un respiro profondo, puoi solo gestire quello che puoi adesso
+  - Se puoi, avvisa tempestivamente la persona con cui hai l'appuntamento/esame
+  - Concentrati sul prossimo passo invece di pensare a quello che è successo
+
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+"
+2026-07-12 16:17:20,4,MEDIO,GENERAL_STRESS,"Ho passato tutto il weekend a dormire, mi sento uno schifo per non aver concluso nulla.","Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Il senso di colpa o l'insoddisfazione sono segnali che qualcosa non va, ma non ti definiscono
+  - Cerca di essere meno severo con te stesso e ricomincia da un piccolo passo positivo
+
+"
+2026-07-12 16:17:20,0,BASSO,POSITIVE,"Finalmente ho capito questo argomento di matematica, non mi sembra vero!","Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+"
+2026-07-12 16:17:20,7,MEDIO,ANXIETY,"Domani parto per le vacanze, ma ho l'ansia di aver dimenticato qualcosa di importante.","Consiglio per l'ansia:
+  - Respira lentamente per alcuni minuti
+  - Concediti una breve pausa
+
+"
+2026-07-12 16:17:20,10,ALTO,GENERAL_STRESS,"Non riesco a staccarmi dal telefono, passo le ore sui social e mi sento in colpa.","Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Il senso di colpa o l'insoddisfazione sono segnali che qualcosa non va, ma non ti definiscono
+  - Cerca di essere meno severo con te stesso e ricomincia da un piccolo passo positivo
+
+Consiglio per il benessere digitale:
+  - Prova a impostare dei timer di utilizzo per le app che ti distraggono di più
+  - Metti il telefono in un'altra stanza quando hai bisogno di concentrarti o riposare
+  - Sostituisci il tempo online con un'attività manuale o una breve passeggiata
+
+"
+2026-07-12 16:17:20,9,ALTO,GENERAL_STRESS,"Oggi ho mangiato malissimo e ho saltato la palestra, mi sento un fallito.","Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Se vuoi, puoi iniziare con piccoli passaggi invece di pensare a tutto subito
+
+"
+2026-07-12 16:17:20,10,ALTO,GENERIC,"Ho perso i dati del computer, il backup non funziona, sto per impazzire!","Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Il professore non ha spiegato bene gli argomenti e all'esame mi ha chiesto cose fuori programma, sono disperato.","Consiglio per l'esame ingiusto:
+  - Confrontati con i rappresentanti degli studenti o i colleghi di corso
+  - Cerca vecchie prove d'esame per capire lo standard reale del docente
+  - Non colpevolizzarti per una bocciatura dovuta a richieste fuori programma
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Continuo a studiare giorno e notte ma i miei voti non migliorano, credo che lascerò l'università.","Consiglio per il percorso accademico:
+  - Non prendere decisioni drastiche sotto forte stress
+  - Prenota un colloquio con il servizio di counseling universitario
+  - Valuta di cambiare metodo di studio, magari l'attuale non si adatta a te
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,Il relatore non risponde alle mie email da settimane e la scadenza per la consegna della tesi si avvicina.,"Consiglio per la tesi:
+  - Recati di persona al ricevimento del professore, le email spesso si perdono
+  - Se l'assenza si prolunga eccessivamente, contatta il coordinatore didattico
+  - Nel frattempo avanza in autonomia con la ricerca bibliografica
+
+Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,Il mio capo continua ad aggiungermi task urgenti all'ultimo minuto e io devo sempre fare gli straordinari.,"Consiglio per i task urgenti:
+  - Chiedi al capo di definire chiaramente le vere priorità per evitare l'effetto 'tutto urgente'
+  - Quando arriva una richiesta all'ultimo minuto, chiedi quale altro task può essere posticipato
+  - Stabilisci dei confini chiari sull'orario di disconnessione lavorativa
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Non so come gestire il rapporto con i miei colleghi, non collaborano e mi lasciano sempre il lavoro più pesante.","Consiglio per i colleghi non collaborativi:
+  - Tieni traccia per iscritto delle assegnazioni e del tuo lavoro svolto
+  - Comunica in modo assertivo ai colleghi quali sono i confini del tuo ruolo
+  - Se il problema persiste, coinvolgi un superiore per riequilibrare i carichi
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Ho paura di non superare il periodo di prova, il carico di lavoro è insopportabile e nessuno mi affianca.","Consiglio per il periodo di prova:
+  - È normale sentirsi insicuri all'inizio, stai imparando un nuovo ruolo
+  - Chiedi proattivamente feedback al tuo manager o a un collega senior
+  - Esprimi chiaramente la necessità di avere maggior affiancamento sui processi nuovi
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Sono in ritardo con la consegna della tesi e il mio relatore non è disponibile, sto per impazzire.","Consiglio per il trasporto:
+  - Prova a partire 10-15 minuti prima per evitare il rush
+  - Durante il viaggio, ascolta musica rilassante o un podcast
+
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+"
+2026-07-12 16:17:20,7,MEDIO,UNIVERSITY,"Non riesco a studiare per l'esame, la materia è troppo difficile e gli appunti sono mancanti.","Consiglio per la materia:
+  - Chiedi aiuto ai compagni o al professore, nessuno nasce esperto
+  - Prova a studiare con un gruppo di studio
+  - Usa risorse aggiuntive: video online, libri, appunti di altri studenti
+
+Consiglio per lo studio:
+  - Chiedi agli amici/compagni di condividere i loro appunti
+  - Chiedi al professore se ci sono materiali aggiuntivi o libri consigliati
+  - Prova a cercare video online che spiegano gli argomenti che non capisci
+
+"
+2026-07-12 16:17:20,9,ALTO,UNIVERSITY,"Ho fallito l'esame per la terza volta, il professore è troppo severo e mi arrendo.","Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Se vuoi, puoi iniziare con piccoli passaggi invece di pensare a tutto subito
+
+Consiglio per il professore:
+  - Ricorda che il professore è lì per insegnarti, non per spaventarti
+  - Prova a fare una domanda o chiedere un chiarimento, spesso è meno severo di quanto sembra
+  - Parla con i tuoi compagni, probabilmente hanno le stesse tue sensazioni
+
+"
+2026-07-12 16:17:20,7,MEDIO,UNIVERSITY,"Sono fuori corso da tre anni e i miei voti non migliorano, voglio abbandonare l'università.","Consiglio per l'università:
+  - Parla con un tutor o con l'ufficio orientamento per organizzare un piano
+  - Concentrati su pochi esami per volta invece di accumularne troppi
+  - Ricorda che molti studenti sono fuori corso, non è una vergogna
+
+Consiglio per il percorso accademico:
+  - Non prendere decisioni drastiche sotto forte stress
+  - Prenota un colloquio con il servizio di counseling universitario
+  - Valuta di cambiare metodo di studio, magari l'attuale non si adatta a te
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Ambiente di lavoro estremamente tossico, i colleghi non collaborano e il mio stipendio è troppo basso.","Consiglio per i colleghi non collaborativi:
+  - Tieni traccia per iscritto delle assegnazioni e del tuo lavoro svolto
+  - Comunica in modo assertivo ai colleghi quali sono i confini del tuo ruolo
+  - Se il problema persiste, coinvolgi un superiore per riequilibrare i carichi
+
+Consiglio per lo stipendio:
+  - Se pensi che il tuo stipendio non sia adeguato, prepara un elenco dei tuoi risultati per chiedere un aumento
+  - Valuta anche opportunità di lavoro alternative
+
+Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Straordinari continui ogni sera, non ce la faccio più, voglio mollare il lavoro.","Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+Consiglio per gli straordinari:
+  - Parla con il capo per capire se questa situazione è temporanea o permanente
+  - Ricorda che il riposo è fondamentale per la tua produttività a lungo termine
+  - Se la situazione è insostenibile, valuta alternative
+
+Consiglio per il lavoro:
+  - Prendi tempo per valutare bene le tue opzioni, non prendere decisioni affrettate per lo stress
+  - Parla con qualcuno di cui ti fidi per avere un parere esterno
+  - Se decidi di cambiare, inizia a cercare alternative in modo organizzato
+
+"
+2026-07-12 16:17:20,9,ALTO,WORK,Ho un meeting importante domani con clienti difficili e il mio progetto è bloccato.,"Consiglio per il progetto:
+  - Parla con il tuo capo o con i colleghi per chiedere aiuto o chiarimenti
+  - Fai una lista dei passaggi che ti bloccano per affrontarli uno alla volta
+  - A volte prendersi una pausa aiuta a vedere le cose da un'altra prospettiva
+
+Consiglio per i clienti difficili:
+  - Prepara bene i punti da discutere prima della riunione
+  - Rimani calmo e professionale, anche se l'altra persona si agita
+  - Prendi appunti per ricordarti i dettagli importanti
+
+"
+2026-07-12 16:17:20,10,ALTO,WORK,"Mi hanno aggiunto troppe responsabilità all'ultimo minuto, il carico di lavoro è insopportabile.","Consiglio per le responsabilità:
+  - Impara a dire no quando il carico è eccessivo
+  - Delega compiti quando possibile
+  - Comunica chiaramente i tuoi limiti ai superiori
+  - Ricorda che la qualità è più importante della quantità
+
+Consiglio per i task urgenti:
+  - Chiedi al capo di definire chiaramente le vere priorità per evitare l'effetto 'tutto urgente'
+  - Quando arriva una richiesta all'ultimo minuto, chiedi quale altro task può essere posticipato
+  - Stabilisci dei confini chiari sull'orario di disconnessione lavorativa
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Ho l'orale di diritto privato domani e il professore boccia tutti, sono in panico assoluto.","Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+Consiglio per l'esame orale:
+  - Prova a ripetere ad alta voce simulando la situazione d'esame
+  - Fai esercizi di respirazione profonda prima di parlare
+  - Ricorda che una scena muta può capitare a tutti, non definisce la tua intelligenza
+
+"
+2026-07-12 16:17:20,0,INCERTO,UNCERTAIN,"Non riesco a memorizzare queste diapositive, la materia è incomprensibile e mi sento un incapace.","Non ho capito bene il tuo messaggio
+  - Prova a descrivere come ti senti usando più dettagli
+
+"
+2026-07-12 16:17:20,4,MEDIO,UNIVERSITY,"Terzo tentativo per questo esame e ho preso di nuovo un voto basso, la mia autostima è a zero.","Consiglio per l'esame:
+  - Non definirti per un singolo voto, è solo un momento
+  - Analizza gli errori per capire dove hai sbagliato e come migliorare
+  - Parla con il professore per chiedere chiarimenti o consigli
+
+"
+2026-07-12 16:17:20,8,ALTO,UNIVERSITY,"Il docente ha spiegato malissimo e pretende che sappiamo a memoria tutto il libro, è ingiusto.","Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+Livello di stress alto:
+  - Valuta una pausa immediata di almeno 15-30 minuti
+  - Se possibile, allontanati dalla situazione stressante
+
+"
+2026-07-12 16:17:20,7,MEDIO,GENERIC,"Non ho passato lo scritto per mezzo punto, la delusione è indescrivibile.","Consiglio per l'esame:
+  - Non definirti per un singolo voto, è solo un momento
+  - Analizza gli errori per capire dove hai sbagliato e come migliorare
+  - Parla con il professore per chiedere chiarimenti o consigli
+
+"
+2026-07-12 16:17:20,10,ALTO,UNIVERSITY,"Sessione estiva terribile: 4 esami in due settimane, sto studiando 15 ore al giorno e sono esausto.","Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+Consiglio per la sessione:
+  - Non cercare di fare tutto: seleziona le priorità vere per questa sessione
+  - Ricorda che accettare un voto più basso a volte salva la salute mentale
+  - Fai pause tattiche: studiare 15 ore al giorno riduce solo il rendimento
+
+"
+2026-07-12 16:17:20,4,MEDIO,UNIVERSITY,"Ho fatto scena muta all'esame, il professore mi ha umiliato davanti a tutti i miei colleghi.","Consiglio per l'esame orale:
+  - Prova a ripetere ad alta voce simulando la situazione d'esame
+  - Fai esercizi di respirazione profonda prima di parlare
+  - Ricorda che una scena muta può capitare a tutti, non definisce la tua intelligenza
+
+"
+2026-07-12 16:17:20,5,MEDIO,UNIVERSITY,"Questo esame è un incubo, gli appunti non hanno senso e non so da dove iniziare a studiare.","Consiglio per l'ansia accademica:
+  - Separa il tuo valore personale dal tuo rendimento accademico
+  - Rifare un corso ti darà solo basi più solide per il futuro
+  - Concentrati sul processo di apprendimento, non solo sul risultato finale
+
+"
+2026-07-12 16:17:20,7,MEDIO,UNIVERSITY,Sono terrorizzato dall'idea di dover rifare questo corso l'anno prossimo.,"Consiglio per l'ansia accademica:
+  - Separa il tuo valore personale dal tuo rendimento accademico
+  - Rifare un corso ti darà solo basi più solide per il futuro
+  - Concentrati sul processo di apprendimento, non solo sul risultato finale
+
+"
+2026-07-12 16:17:20,9,ALTO,UNIVERSITY,Mi sento paralizzato dall'ansia da prestazione ogni volta che mi siedo davanti alla commissione d'esame.,"Consiglio per l'ansia accademica:
+  - Separa il tuo valore personale dal tuo rendimento accademico
+  - Rifare un corso ti darà solo basi più solide per il futuro
+  - Concentrati sul processo di apprendimento, non solo sul risultato finale
+
+"
+2026-07-12 16:17:21,9,ALTO,UNIVERSITY,"Il relatore mi ha bocciato il primo capitolo dopo mesi di lavoro, voglio solo piangere.","Consiglio per l'esame:
+  - Non definirti per un singolo voto, è solo un momento
+  - Analizza gli errori per capire dove hai sbagliato e come migliorare
+  - Parla con il professore per chiedere chiarimenti o consigli
+
+Consiglio per il lavoro:
+  - Organizza le attività per priorità (es. matrice di Eisenhower)
+  - Evita il multitasking: concentrati su un compito alla volta
+  - Fai una pausa di 5-10 minuti ogni ora
+
+"
+2026-07-12 16:17:21,0,BASSO,POSITIVE,Nessuno mi risponde in segreteria e rischio di non potermi iscrivere all'appello di laurea.,"Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+"
+2026-07-12 16:17:21,10,ALTO,GENERIC,"Vedo tutti i miei amici laurearsi e io sono rimasto bloccato, mi sento un fallimento totale.","Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Se vuoi, puoi iniziare con piccoli passaggi invece di pensare a tutto subito
+
+Consiglio per l'ansia accademica:
+  - Separa il tuo valore personale dal tuo rendimento accademico
+  - Rifare un corso ti darà solo basi più solide per il futuro
+  - Concentrati sul processo di apprendimento, non solo sul risultato finale
+
+"
+2026-07-12 16:17:21,9,ALTO,UNIVERSITY,"Ho perso ogni motivazione, studiare è diventato una tortura e credo che lascerò l'università per sempre.","Consiglio per il percorso accademico:
+  - Non prendere decisioni drastiche sotto forte stress
+  - Prenota un colloquio con il servizio di counseling universitario
+  - Valuta di cambiare metodo di studio, magari l'attuale non si adatta a te
+
+"
+2026-07-12 16:17:21,10,ALTO,UNIVERSITY,La scadenza per la consegna della tesi è dopodomani e il software mi ha appena cancellato metà del lavoro!,"Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+"
+2026-07-12 16:17:21,5,MEDIO,UNIVERSITY,Sono fuori corso da talmente tanto tempo che provo vergogna a incontrare i miei ex compagni di studio.,"Consiglio per l'università:
+  - Parla con un tutor o con l'ufficio orientamento per organizzare un piano
+  - Concentrati su pochi esami per volta invece di accumularne troppi
+  - Ricorda che molti studenti sono fuori corso, non è una vergogna
+
+"
+2026-07-12 16:17:21,3,MEDIO,UNIVERSITY,"Il professore non si è presentato al ricevimento e non mi ha nemmeno avvisato, ho perso un'intera giornata.","Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+Livello di stress moderato:
+  - Alterna attività e recupero
+  - Fai una breve pausa di 5-10 minuti
+
+"
+2026-07-12 16:17:21,4,MEDIO,GENERAL_STRESS,Non riesco a trovare materiale bibliografico e il mio tutor è completamente sparito nel nulla.,"Consiglio per lo stress:
+  - Concediti una breve pausa
+  - Respira lentamente per qualche minuto
+
+"
+2026-07-12 16:17:21,3,MEDIO,GENERIC,"Vorrei mollare tutto, i voti non migliorano nonostante io non abbia più una vita sociale.","Consiglio per il benessere digitale:
+  - Prova a impostare dei timer di utilizzo per le app che ti distraggono di più
+  - Metti il telefono in un'altra stanza quando hai bisogno di concentrarti o riposare
+  - Sostituisci il tempo online con un'attività manuale o una breve passeggiata
+
+Consiglio per il percorso accademico:
+  - Non prendere decisioni drastiche sotto forte stress
+  - Prenota un colloquio con il servizio di counseling universitario
+  - Valuta di cambiare metodo di studio, magari l'attuale non si adatta a te
+
+"
+2026-07-12 16:17:21,10,ALTO,UNIVERSITY,L'idea della discussione della tesi mi provoca veri e propri attacchi di panico.,"Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+"
+2026-07-12 16:17:21,8,ALTO,WORK,"Il cliente ha cambiato le specifiche del progetto ieri sera e la scadenza è stamattina, sto impazzendo.","Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+"
+2026-07-12 16:17:21,3,MEDIO,WORK,"Lavoro 10 ore al giorno e non è mai abbastanza, il carico di lavoro è semplicemente disumano.","Consiglio per il lavoro:
+  - Organizza le attività per priorità (es. matrice di Eisenhower)
+  - Evita il multitasking: concentrati su un compito alla volta
+  - Fai una pausa di 5-10 minuti ogni ora
+
+"
+2026-07-12 16:17:21,6,MEDIO,WORK,"Il server di produzione è andato giù, il capo urla e nessuno sa come risolvere il problema.","Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+Consiglio per le emergenze tecniche:
+  - La tecnologia può fallire: non farti prendere dal panico personale
+  - Segnala subito il problema ai tecnici o ai superiori in modo trasparente
+  - Affronta un problema tecnico alla volta procedendo metodicamente
+
+"
+2026-07-12 16:17:21,10,ALTO,WORK,"Mi costringono a fare straordinari non pagati, mi sento sfruttato e completamente esaurito.","Consiglio per i limiti lavorativi:
+  - È fondamentale far rispettare i confini del proprio orario lavorativo
+  - Informati sui tuoi diritti contrattuali e parlane con un sindacato se necessario
+  - Ricorda che dire 'no' al lavoro extra non retribuito è un tuo diritto
+
+"
+2026-07-12 16:17:21,10,ALTO,WORK,"Ho troppe responsabilità e zero potere decisionale, è la ricetta perfetta per l'esaurimento nervoso.","Consiglio per le responsabilità:
+  - Impara a dire no quando il carico è eccessivo
+  - Delega compiti quando possibile
+  - Comunica chiaramente i tuoi limiti ai superiori
+  - Ricorda che la qualità è più importante della quantità
+
+"
+2026-07-12 16:17:21,10,ALTO,WORK,"Oggi ho dovuto coprire il turno di due colleghi malati, non ho mangiato e mi tremano le mani dallo stress.","Consiglio per la routine:
+  - Cerca di fare pause regolari per mangiare, anche veloci
+  - Porta con te spuntini sani (frutta, yogurt, noci)
+
+"
+2026-07-12 16:17:21,10,ALTO,WORK,"Il progetto è in ritardo di mesi, i fondi sono finiti e io non dormo la notte per l'ansia.","Consiglio per il trasporto:
+  - Prova a partire 10-15 minuti prima per evitare il rush
+  - Durante il viaggio, ascolta musica rilassante o un podcast
+
+"
+2026-07-12 16:17:21,9,ALTO,WORK,Continuano ad aggiungermi task urgenti all'ultimo minuto come se io non avessi una vita privata.,"Consiglio per i task urgenti:
+  - Chiedi al capo di definire chiaramente le vere priorità per evitare l'effetto 'tutto urgente'
+  - Quando arriva una richiesta all'ultimo minuto, chiedi quale altro task può essere posticipato
+  - Stabilisci dei confini chiari sull'orario di disconnessione lavorativa
+
+"
+2026-07-12 16:17:21,3,MEDIO,WORK,"Sono rientrato dalle ferie e ho trovato 400 email non lette, voglio licenziarmi all'istante.","Consiglio per il lavoro:
+  - Organizza le attività per priorità
+  - Evita il multitasking
+
+Livello di stress moderato:
+  - Alterna attività e recupero
+  - Fai una breve pausa di 5-10 minuti
+
+"
+2026-07-12 16:17:21,10,ALTO,WORK,"La scadenza del bando è tra un'ora e il portale governativo è bloccato, potremmo perdere milioni.","Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+Consiglio per le emergenze tecniche:
+  - La tecnologia può fallire: non farti prendere dal panico personale
+  - Segnala subito il problema ai tecnici o ai superiori in modo trasparente
+  - Affronta un problema tecnico alla volta procedendo metodicamente
+
+"
+2026-07-12 16:17:21,7,MEDIO,WORK,"Il mio manager mi micromanaggia costantemente, non ho un minimo di autonomia e sono frustrato.","Consiglio per la gestione del ruolo:
+  - Cerca di costruire fiducia comunicando proattivamente lo stato dei tuoi task
+  - Chiedi un feedback 1-to-1 formale sulle tue prospettive di crescita
+  - Metti per iscritto gli accordi sulle deleghe e responsabilità
+
+"
+2026-07-12 16:17:21,6,MEDIO,WORK,"L'ambiente di lavoro è un covo di vipere, i colleghi parlano alle spalle e non collaborano mai.","Consiglio per i colleghi non collaborativi:
+  - Tieni traccia per iscritto delle assegnazioni e del tuo lavoro svolto
+  - Comunica in modo assertivo ai colleghi quali sono i confini del tuo ruolo
+  - Se il problema persiste, coinvolgi un superiore per riequilibrare i carichi
+
+Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+"
+2026-07-12 16:17:21,6,MEDIO,WORK,"Sono stato scavalcato per la promozione da uno che lavora metà di me, la rabbia è incontenibile.","Consiglio per la gestione del ruolo:
+  - Cerca di costruire fiducia comunicando proattivamente lo stato dei tuoi task
+  - Chiedi un feedback 1-to-1 formale sulle tue prospettive di crescita
+  - Metti per iscritto gli accordi sulle deleghe e responsabilità
+
+"
+2026-07-12 16:17:21,10,ALTO,WORK,"Il periodo di prova sta finendo e il mio supervisore non mi ha fatto mezzo complimento, ho il terrore di essere licenziato.","Consiglio per il periodo di prova:
+  - È normale sentirsi insicuri all'inizio, stai imparando un nuovo ruolo
+  - Chiedi proattivamente feedback al tuo manager o a un collega senior
+  - Esprimi chiaramente la necessità di avere maggior affiancamento sui processi nuovi
+
+"
+2026-07-12 16:17:21,5,MEDIO,WORK,"Ho sollevato un problema di sicurezza e mi hanno isolato, mi sento completamente solo in ufficio.","Consiglio per le emergenze tecniche:
+  - La tecnologia può fallire: non farti prendere dal panico personale
+  - Segnala subito il problema ai tecnici o ai superiori in modo trasparente
+  - Affronta un problema tecnico alla volta procedendo metodicamente
+
+"
+2026-07-12 16:17:21,3,MEDIO,WORK,"Il capo ha preso il merito del mio lavoro davanti al direttore generale, sono disgustato.","Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+"
+2026-07-12 16:17:21,2,BASSO,WORK,Ho dovuto gestire un cliente maleducato e aggressivo per ore senza alcun supporto aziendale.,"Consiglio per il lavoro:
+  - Organizza le attività per priorità
+  - Evita il multitasking
+
+"
+2026-07-12 16:17:21,0,INCERTO,UNCERTAIN,Mi hanno negato le ferie per la terza volta di fila a causa di 'emergenze aziendali'.,"Non ho capito bene il tuo messaggio
+  - Prova a descrivere come ti senti usando più dettagli
+
+"
+2026-07-12 16:17:21,7,MEDIO,GENERIC,Non vengo pagato abbastanza per sopportare questo clima di terrore psicologico quotidiano.,"Mantieni un buon equilibrio tra attività e riposo
+
+"
+2026-07-12 16:17:21,3,MEDIO,WORK,Ho pianto in bagno per la frustrazione dopo l'ennesima riunione in cui mi hanno trattato a pesci in faccia.,"Consiglio per il lavoro:
+  - Organizza le attività per priorità (es. matrice di Eisenhower)
+  - Evita il multitasking: concentrati su un compito alla volta
+  - Fai una pausa di 5-10 minuti ogni ora
+
+"
+2026-07-12 16:17:21,8,ALTO,WORK,"Treno cancellato per colpa della neve, ho perso la coincidenza e adesso salterò un colloquio di lavoro vitale.","Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Il senso di colpa o l'insoddisfazione sono segnali che qualcosa non va, ma non ti definiscono
+  - Cerca di essere meno severo con te stesso e ricomincia da un piccolo passo positivo
+
+Consiglio per il clima:
+  - Indossa scarpe antiscivolo e copriti bene
+  - Evita spostamenti non necessari se la strada è scivolosa
+
+"
+2026-07-12 16:17:21,10,ALTO,WORK,"C'è un'afa asfissiante in ufficio perché l'aria condizionata è rotta, mi sento svenire dalla stanchezza.","Consiglio per il clima:
+  - Idratati regolarmente con acqua fresca (circa 2 litri al giorno)
+  - Resta in luoghi freschi, evita l'esposizione diretta al sole nelle ore più calde
+  - Indossa abiti leggeri e traspiranti
+
+Consiglio per il lavoro:
+  - Organizza le attività per priorità (es. matrice di Eisenhower)
+  - Evita il multitasking: concentrati su un compito alla volta
+  - Fai una pausa di 5-10 minuti ogni ora
+
+"
+2026-07-12 16:17:21,6,MEDIO,WORK,Non dormo da due giorni per preparare la presentazione e stamattina ho pure forato una gomma dell'auto.,"Consiglio per il lavoro:
+  - Organizza le attività per priorità
+  - Evita il multitasking
+
+Livello di stress moderato:
+  - Alterna attività e recupero
+  - Fai una breve pausa di 5-10 minuti
+
+"
+2026-07-12 16:17:21,2,BASSO,UNIVERSITY,"Ho fatto le tre di notte sui libri, stamattina fa un freddo cane e l'autobus mi ha lasciato a piedi.","Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+"
+2026-07-12 16:17:21,10,ALTO,UNIVERSITY,"Sono in ritardo per l'esame, c'è un traffico infernale e la mia ansia ha raggiunto livelli insostenibili.","Consiglio per il trasporto:
+  - Prova a partire 10-15 minuti prima per evitare il rush
+  - Durante il viaggio, ascolta musica rilassante o un podcast
+
+"
+2026-07-12 16:17:21,7,MEDIO,WORK,Ho litigato furiosamente con il mio partner perché il lavoro mi sta assorbendo ogni energia vitale.,"Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+"
+2026-07-12 16:17:21,1,BASSO,UNIVERSITY,"Il mio computer si è rotto perdendo gli appunti, piove a dirotto e non ho i soldi per comprarne uno nuovo.","Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+"
+2026-07-12 16:17:21,8,ALTO,UNIVERSITY,"Sopravvivo a caffè e ansia, non ho più il controllo della mia vita tra università e lavoretti serali.","Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+Livello di stress alto:
+  - Valuta una pausa immediata di almeno 15-30 minuti
+  - Se possibile, allontanati dalla situazione stressante
+
+"
+2026-07-12 16:17:21,5,MEDIO,GENERAL_STRESS,"Mio padre sta male, io ho la febbre ma devo comunque finire questa maledetta relazione tecnica per domani.","Consiglio per lo stress:
+  - Concediti una breve pausa
+  - Respira lentamente per qualche minuto
+
+"
+2026-07-12 16:17:21,4,MEDIO,FATIGUE,Sono così stanco che ieri mi sono addormentato in metro e ho saltato la fermata per arrivare in dipartimento.,"Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+"
+2026-07-12 16:17:21,10,ALTO,ANXIETY,"Ho un senso di angoscia costante nel petto e non riesco a respirare bene, ho troppa paura del futuro.","Consiglio per l'ansia:
+  - Respira lentamente per alcuni minuti
+  - Allontanati temporaneamente dalla situazione stressante
+
+"
+2026-07-12 16:17:21,10,ALTO,ANXIETY,"Mi sento agitato senza motivo da tre giorni, è come se dovesse succedere qualcosa di terribile da un momento all'altro.","Consiglio per l'ansia:
+  - Respira lentamente per alcuni minuti
+  - Allontanati temporaneamente dalla situazione stressante
+
+"
+2026-07-12 16:17:21,10,ALTO,ANGER,Ho litigato furiosamente con il mio padrone di casa e l'odio che provo in questo momento è indescrivibile.,"Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+"
+2026-07-12 16:17:21,4,MEDIO,ANGER,"Sono arrabbiato nero perché mi hanno rubato la bicicletta e la polizia non fa nulla, è una vergogna!","Consiglio per la rabbia:
+  - Allontanati per qualche minuto dalla situazione
+  - Respira lentamente prima di reagire
+
+"
+2026-07-12 16:17:21,6,MEDIO,FATIGUE,"Non ho chiuso occhio per tutta la notte, mi sento uno straccio e sono fisicamente distrutto.","Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+"
+2026-07-12 16:17:21,10,ALTO,FATIGUE,"La spossatezza mi sta uccidendo, non ho le forze nemmeno per alzarmi dal letto a prepararmi un caffè.","Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+"
+2026-07-12 16:17:21,10,ALTO,GENERIC,"Ho perso le chiavi di casa, il telefono è scarico e mi sento completamente abbandonato dal mondo.","Consiglio per il benessere digitale:
+  - Prova a impostare dei timer di utilizzo per le app che ti distraggono di più
+  - Metti il telefono in un'altra stanza quando hai bisogno di concentrarti o riposare
+  - Sostituisci il tempo online con un'attività manuale o una breve passeggiata
+
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+  - Ricorda che hai persone a cui puoi rivolgerti e che si preoccupano di te
+  - Se la sensazione persiste, considera di parlare con un professionista
+
+"
+2026-07-12 16:17:21,10,ALTO,FATIGUE,"La mia vita è un disastro, mi sento sopraffatto da tutto e non so come farcela ad andare avanti.","Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+"
+2026-07-12 16:17:21,5,MEDIO,CLIMATE,"Questa pioggia ininterrotta mi mette una tristezza infinita, il freddo mi entra nelle ossa e non voglio uscire.","Consiglio per il clima:
+  - Assicurati di avere indumenti asciutti a disposizione
+  - Una volta a casa, asciugati bene per evitare raffreddori
+
+"
+2026-07-12 16:17:21,4,MEDIO,CLIMATE,"L'afa di oggi è insopportabile, mi sento debole e sudato, il clima è letteralmente un inferno.","Consiglio per il clima:
+  - Idratati regolarmente con acqua fresca (circa 2 litri al giorno)
+  - Resta in luoghi freschi, evita l'esposizione diretta al sole nelle ore più calde
+  - Indossa abiti leggeri e traspiranti
+
+"
+2026-07-12 16:17:21,0,BASSO,POSITIVE,"Ho ricevuto una notizia bellissima, la mia giornata preferita in assoluto, mi sento invincibile!","Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+"
+2026-07-12 16:17:21,0,BASSO,POSITIVE,"Ho finalmente concluso quel progetto personale e mi sento benissimo, un momento perfetto.","Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+  - Ottimo lavoro nel completare i tuoi compiti!
+
+"
+2026-07-12 16:17:21,0,BASSO,POSITIVE,Oggi ho comprato il pane e poi sono tornato a casa guardando la televisione sul divano.,"Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+"
+2026-07-12 16:17:21,0,INCERTO,UNCERTAIN,La scatola è sulla scrivania vicino alla finestra del salotto.,"Non ho capito bene il tuo messaggio
+  - Prova a descrivere come ti senti usando più dettagli
+
+"
+2026-07-12 16:56:58,0,INCERTO,UNCERTAIN,ciao,"Non ho capito bene il tuo messaggio
+  - Prova a descrivere come ti senti usando più dettagli
+
+"

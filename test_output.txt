@@ -1,0 +1,2183 @@
+=== MANUAL TEST ===
+
+--- Phrase: "Oggi è la mia giornata preferita!" ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [preferita (-2), Pattern contestuale: "giornata preferita" (-3), Impatto emotivo pesato (-3)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+
+
+--- Phrase: "Ho vinto al concorso, sono felicissimo!" ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [vinto (-3), concorso (-2), felicissimo (-5), Pattern contestuale: "vinto al concorso" (-4), Impatto emotivo pesato (-6)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+  - Congratulazioni per il tuo risultato!
+
+
+
+--- Phrase: "Ho passato l'esame con il massimo dei voti!" ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [passato (-2), esame (+2), massimo (-3), Pattern contestuale: "ho passato l'esame" (-3), Pattern contestuale: "massimo dei voti" (-4), Impatto emotivo pesato (-6)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+  - Congratulazioni per il tuo risultato!
+
+
+
+--- Phrase: "Stasera cena con gli amici, sono contento!" ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [cena (0), amici (-1), contento (-3), Impatto emotivo pesato (-3)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+
+
+--- Phrase: "Ho fatto una lunga corsa e mi sono sentito benissimo." ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [benissimo (-4), Impatto emotivo pesato (-3)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+
+
+--- Phrase: "Fa troppo caldo oggi, non ce la faccio più!" ---
+Score: 10
+Level: ALTO
+Category: CLIMATE
+Indicators: [caldo (+2), Intensificatore: troppo (+2), Pattern contestuale: "non ce la faccio più" (+4), Pattern contestuale: "fa troppo caldo" (+3), Impatto emotivo pesato (+7)]
+
+--- Recommendations ---
+Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+
+
+--- Phrase: "Afa insopportabile, mi sento male." ---
+Score: 10
+Level: ALTO
+Category: CLIMATE
+Indicators: [afa (+2), male (+3), Pattern contestuale: "mi sento male" (+3), Pattern contestuale: "afa" (+2), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per il clima:
+  - Idratati regolarmente con acqua fresca (circa 2 litri al giorno)
+  - Resta in luoghi freschi, evita l'esposizione diretta al sole nelle ore più calde
+  - Indossa abiti leggeri e traspiranti
+
+
+
+--- Phrase: "Fa freddo e umido, non mi sento bene." ---
+Score: 8
+Level: ALTO
+Category: CLIMATE
+Indicators: [freddo (+2), umido (+1), Negazione rilevata: bene (2), Pattern contestuale: "mi sento bene" (-2), Pattern contestuale: "fa freddo" (+2), Pattern contestuale: "umido" (+1), Negazione di stato positivo: "non mi sento bene" (+3), Impatto emotivo pesato (-1)]
+
+--- Recommendations ---
+Consiglio per il clima:
+  - Copriti bene a strati e indossa abiti caldi
+  - Bevi bevande calde (tisane, thè) per riscaldarti
+  - Assicurati che la stanza sia a una temperatura confortevole
+  - Usa un deumidificatore se l'umidità è troppo elevata
+  - Indossa abiti che permettano alla pelle di respirare
+
+
+
+--- Phrase: "Gelo terribile oggi, non posso uscire!" ---
+Score: 8
+Level: ALTO
+Category: CLIMATE
+Indicators: [gelo (+3), Pattern contestuale: "gelo" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per il clima:
+  - Copriti bene a strati e indossa abiti caldi
+  - Bevi bevande calde (tisane, thè) per riscaldarti
+  - Assicurati che la stanza sia a una temperatura confortevole
+
+
+
+--- Phrase: "Pioggia che non finisce, è terribile!" ---
+Score: 8
+Level: ALTO
+Category: CLIMATE
+Indicators: [pioggia (+1), Pattern contestuale: "pioggia che non finisce" (+2), Pattern contestuale: "è terribile" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per il clima:
+  - Assicurati di avere indumenti asciutti a disposizione
+  - Una volta a casa, asciugati bene per evitare raffreddori
+
+
+
+--- Phrase: "Neve abbondante, devo stare a casa." ---
+Score: 1
+Level: BASSO
+Category: CLIMATE
+Indicators: [neve (+1), casa (0)]
+
+--- Recommendations ---
+Consiglio per il clima:
+  - Indossa scarpe antiscivolo e copriti bene
+  - Evita spostamenti non necessari se la strada è scivolosa
+
+
+
+--- Phrase: "Clima perfetto oggi, sono felicissimo!" ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [clima (0), felicissimo (-5), Pattern contestuale: "clima perfetto" (-2), Impatto emotivo pesato (-6)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+
+
+--- Phrase: "Giornata soleggiata e bella." ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [Pattern contestuale: "giornata soleggiata" (-2)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+
+
+--- Phrase: "Ho un esame domani e non ho studiato niente!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [esame (+2), Negazione rilevata: studiato (-2), Pattern contestuale: "non ho studiato niente" (+5), Pattern contestuale: "esame domani" (+3), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per lo studio:
+  - Usa la tecnica del Pomodoro: 25 minuti di studio, 5 minuti di pausa
+  - Dividi gli argomenti in piccoli passaggi gestibili
+  - Se possibile, organizza un gruppo di studio con amici
+
+
+
+--- Phrase: "Sessione d'esami terribile, sono stressato!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [sessione (+2), esami (+3), stressato (+4), Pattern contestuale: "sessione d'esami" (+3), Impatto emotivo pesato (+6)]
+
+--- Recommendations ---
+Consiglio per la sessione:
+  - Non cercare di fare tutto: seleziona le priorità vere per questa sessione
+  - Ricorda che accettare un voto più basso a volte salva la salute mentale
+  - Fai pause tattiche: studiare 15 ore al giorno riduce solo il rendimento
+
+
+
+--- Phrase: "Non ho passato l'esame, devo rifarlo." ---
+Score: 9
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [Negazione rilevata: passato (2), esame (+2), Pattern contestuale: "non ho passato l'esame" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per l'esame:
+  - Non definirti per un singolo voto, è solo un momento
+  - Analizza gli errori per capire dove hai sbagliato e come migliorare
+  - Parla con il professore per chiedere chiarimenti o consigli
+
+
+
+--- Phrase: "Ho preso un voto basso, sono deluso." ---
+Score: 7
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [voto (0), deluso (+3), Pattern contestuale: "ho preso un voto basso" (+2), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per l'esame:
+  - Non definirti per un singolo voto, è solo un momento
+  - Analizza gli errori per capire dove hai sbagliato e come migliorare
+  - Parla con il professore per chiedere chiarimenti o consigli
+
+
+
+--- Phrase: "Prova intermedia domani, sono nervoso." ---
+Score: 9
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [prova (+1), nervoso (+3), Pattern contestuale: "prova intermedia" (+2), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+Livello di stress alto:
+  - Valuta una pausa immediata di almeno 15-30 minuti
+  - Se possibile, allontanati dalla situazione stressante
+
+
+
+--- Phrase: "Materia impossibile, non capisco niente!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [impossibile (+3), Pattern contestuale: "materia impossibile" (+3), Pattern contestuale: "non capisco niente" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la materia:
+  - Chiedi aiuto ai compagni o al professore, nessuno nasce esperto
+  - Prova a studiare con un gruppo di studio
+  - Usa risorse aggiuntive: video online, libri, appunti di altri studenti
+
+
+
+--- Phrase: "Progetto di gruppo stressante, devo fare tutto io!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [progetto (+1), Pattern contestuale: "progetto di gruppo stressante" (+3), Pattern contestuale: "devo fare tutto io" (+3), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per i lavori di gruppo:
+  - Definite ruoli e scadenze chiare per ogni membro del gruppo fin da subito
+  - Se qualcuno non collabora, affronta il problema apertamente ma con calma
+  - Ricorda che imparare a collaborare è importante quanto l'argomento stesso
+
+
+
+--- Phrase: "Tesi che non va avanti, sono bloccato." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [tesi (+2), bloccato (+2), Pattern contestuale: "tesi che non va avanti" (+3), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per la tesi:
+  - Parla subito con il tuo relatore per chiarire le difficoltà
+  - Dividi il lavoro in piccoli obiettivi invece di pensare a tutto insieme
+  - Prendi un piccolo passo ogni giorno, anche 30 minuti
+
+
+
+--- Phrase: "Relatore che non mi aiuta, sono frustrato." ---
+Score: 7
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [relatore (+1), frustrato (+4), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la tesi:
+  - Prova a contattare il relatore con un messaggio specifico e chiaro
+  - Chiedi un appuntamento per discutere i tuoi dubbi
+  - Se possibile, chiedi aiuto anche a un altro professore o tutor
+
+
+
+--- Phrase: "Fuori corso da anni, non so come fare." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [Pattern contestuale: "fuori corso da anni" (+4), Pattern contestuale: "non so come fare" (+3), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+Consiglio per l'università:
+  - Parla con un tutor o con l'ufficio orientamento per organizzare un piano
+  - Concentrati su pochi esami per volta invece di accumularne troppi
+  - Ricorda che molti studenti sono fuori corso, non è una vergogna
+
+
+
+--- Phrase: "Studio giorno e notte, sono esausto!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [studio (+2), notte (0), esausto (+4), Pattern contestuale: "studio giorno e notte" (+4), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+
+
+--- Phrase: "Troppi compiti, non ho tempo per niente!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [compiti (+2), Pattern contestuale: "non ho tempo per niente" (+3), Pattern contestuale: "troppi compiti" (+3), Routine stressante: "non ho tempo" (+2), Impatto emotivo pesato (+6)]
+
+--- Recommendations ---
+Consiglio per la sessione:
+  - Non cercare di fare tutto: seleziona le priorità vere per questa sessione
+  - Ricorda che accettare un voto più basso a volte salva la salute mentale
+  - Fai pause tattiche: studiare 15 ore al giorno riduce solo il rendimento
+
+
+
+--- Phrase: "Esame orale che mi terrorizza!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [esame (+2), terrorizza (+4), Pattern contestuale: "mi terrorizza" (+4), Pattern contestuale: "esame orale" (+2), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per l'esame orale:
+  - Prova a ripetere ad alta voce simulando la situazione d'esame
+  - Fai esercizi di respirazione profonda prima di parlare
+  - Ricorda che una scena muta può capitare a tutti, non definisce la tua intelligenza
+
+
+
+--- Phrase: "Slides non sufficienti, non so come studiare." ---
+Score: 7
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [slides (+1), Negazione rilevata: studiare (-2), Pattern contestuale: "slides non sufficienti" (+2), Impatto emotivo pesato (+6)]
+
+--- Recommendations ---
+Consiglio per lo studio:
+  - Chiedi agli amici/compagni di condividere i loro appunti
+  - Chiedi al professore se ci sono materiali aggiuntivi o libri consigliati
+  - Prova a cercare video online che spiegano gli argomenti che non capisci
+
+
+
+--- Phrase: "Professore severo, ho paura!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [professore (+1), paura (+3), Pattern contestuale: "professore severo" (+2), Pattern contestuale: "ho paura" (+3), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per il professore:
+  - Ricorda che il professore è lì per insegnarti, non per spaventarti
+  - Prova a fare una domanda o chiedere un chiarimento, spesso è meno severo di quanto sembra
+  - Parla con i tuoi compagni, probabilmente hanno le stesse tue sensazioni
+
+
+
+--- Phrase: "Lavoro stressante, non ce la faccio più!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [lavoro (+1), Pattern contestuale: "non ce la faccio più" (+4), Pattern contestuale: "lavoro stressante" (+3), Impatto emotivo pesato (+11)]
+
+--- Recommendations ---
+Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+
+
+--- Phrase: "Carico di lavoro eccessivo, sono sopraffatto!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [carico (+2), lavoro (+1), sopraffatto (+5), Pattern contestuale: "carico di lavoro eccessivo" (+4), Impatto emotivo pesato (+7)]
+
+--- Recommendations ---
+Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+Consiglio per il lavoro:
+  - Parla con il tuo capo per spiegare che hai troppe cose da fare
+  - Priorizza i compiti più urgenti e importanti
+  - Non esitare a chiedere aiuto ai colleghi se puoi
+
+
+
+--- Phrase: "Straordinari continui, sono esausto!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [straordinari (+2), esausto (+4), Pattern contestuale: "straordinari continui" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+Consiglio per gli straordinari:
+  - Parla con il capo per capire se questa situazione è temporanea o permanente
+  - Ricorda che il riposo è fondamentale per la tua produttività a lungo termine
+  - Se la situazione è insostenibile, valuta alternative
+
+
+
+--- Phrase: "Scadenza domani, non ho finito il progetto!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [scadenza (+2), Negazione rilevata: finito (2), progetto (+1), Pattern contestuale: "non ho finito il progetto" (+3), Pattern contestuale: "scadenza domani" (+4), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+
+
+--- Phrase: "Scadenze tutte insieme, sto per impazzire!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [scadenze (+2), Pattern contestuale: "scadenze tutte insieme" (+4), Pattern contestuale: "sto per impazzire" (+4), Impatto emotivo pesato (+12)]
+
+--- Recommendations ---
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+
+
+--- Phrase: "Capo severo che mi urla contro!" ---
+Score: 8
+Level: ALTO
+Category: WORK
+Indicators: [capo (+1), Pattern contestuale: "capo severo che mi urla contro" (+5), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per il capo:
+  - Cerca di comunicare in modo chiaro e calmo
+  - Se la situazione è insostenibile, parla con il dipartimento HR
+  - Ricorda che il tuo benessere è più importante di un lavoro
+
+Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+
+
+--- Phrase: "Litigio con un collega, è stato orribile!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [litigio (+3), collega (+1), orribile (+3), Pattern contestuale: "litigio con un collega" (+3), Pattern contestuale: "è stato orribile" (+3), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per relazioni lavorative:
+  - Prendi del tempo per calmarti prima di parlare
+  - Cerca di essere professionale e rispettoso, anche se sei arrabbiato
+  - Se la situazione è grave, puoi chiedere aiuto al tuo capo o al dipartimento HR
+
+
+
+--- Phrase: "Ambiente di lavoro tossico, non so come fare!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [lavoro (+1), Pattern contestuale: "ambiente di lavoro tossico" (+4), Pattern contestuale: "non so come fare" (+3), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+
+
+--- Phrase: "Presentazione importante domani, sono terrorizzato!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [presentazione (+1), terrorizzato (+4), Pattern contestuale: "presentazione importante" (+2), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per la presentazione:
+  - Prepara bene i tuoi punti chiave, più sai più ti sentirai sicuro
+  - Prova a fare una prova generale davanti a uno specchio o a un amico
+  - Ricorda che è normale essere nervosi, spesso è un segno che vuoi fare bene
+
+
+
+--- Phrase: "Meeting con clienti difficili, sono nervoso!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [meeting (+1), clienti (+1), nervoso (+3), Pattern contestuale: "meeting con clienti" (+3), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per i clienti difficili:
+  - Prepara bene i punti da discutere prima della riunione
+  - Rimani calmo e professionale, anche se l'altra persona si agita
+  - Prendi appunti per ricordarti i dettagli importanti
+
+
+
+--- Phrase: "Progetto bloccato, non so come continuare!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [progetto (+1), bloccato (+2), Pattern contestuale: "progetto bloccato" (+3), Impatto emotivo pesato (+11)]
+
+--- Recommendations ---
+Consiglio per il progetto:
+  - Parla con il tuo capo o con i colleghi per chiedere aiuto o chiarimenti
+  - Fai una lista dei passaggi che ti bloccano per affrontarli uno alla volta
+  - A volte prendersi una pausa aiuta a vedere le cose da un'altra prospettiva
+
+
+
+--- Phrase: "Riunioni infinite tutta la giornata!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [riunioni (+2), Pattern contestuale: "riunioni infinite" (+3), Routine stressante: "tutta la giornata" (+2), Impatto emotivo pesato (+12)]
+
+--- Recommendations ---
+Consiglio per le riunioni:
+  - Chiedi al tuo capo se è possibile partecipare solo alle riunioni che ti riguardano direttamente
+  - Proponi di limitare la durata delle riunioni o di usare email per alcuni aggiornamenti
+
+
+
+--- Phrase: "Non sono stato promosso, sono deluso!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [Negazione rilevata: promosso (2), deluso (+3), Pattern contestuale: "non sono stato promosso" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la promozione:
+  - Parla con il capo per capire i motivi e cosa puoi migliorare per la prossima volta
+  - Non definirti per una sola opportunità, ce ne saranno altre
+  - Usa questa esperienza per crescere professionalmente
+
+
+
+--- Phrase: "Stipendio basso, non basta!" ---
+Score: 8
+Level: ALTO
+Category: WORK
+Indicators: [stipendio (0), Pattern contestuale: "stipendio basso" (+2), Impatto emotivo pesato (+6)]
+
+--- Recommendations ---
+Consiglio per lo stipendio:
+  - Se pensi che il tuo stipendio non sia adeguato, prepara un elenco dei tuoi risultati per chiedere un aumento
+  - Valuta anche opportunità di lavoro alternative
+
+
+
+--- Phrase: "Voglio lasciare il lavoro, sono stressato!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [lavoro (+1), stressato (+4), Pattern contestuale: "voglio lasciare il lavoro" (+4), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per il lavoro:
+  - Prendi tempo per valutare bene le tue opzioni, non prendere decisioni affrettate per lo stress
+  - Parla con qualcuno di cui ti fidi per avere un parere esterno
+  - Se decidi di cambiare, inizia a cercare alternative in modo organizzato
+
+
+
+--- Phrase: "Oggi ho avuto una giornata terribile, non so come farcela." ---
+Score: 10
+Level: ALTO
+Category: GENERIC
+Indicators: [Pattern contestuale: "non so come farcela" (+4), Pattern contestuale: "giornata terribile" (+4), Impatto emotivo pesato (+5)]
+
+--- Recommendations ---
+Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+
+
+--- Phrase: "Ho litigato con il mio migliore amico, è stato orribile." ---
+Score: 10
+Level: ALTO
+Category: ANGER
+Indicators: [litigato (+3), migliore (-3), amico (-1), orribile (+3), Pattern contestuale: "è stato orribile" (+3), Pattern contestuale: "ho litigato" (+3), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+
+
+--- Phrase: "La mia famiglia non mi capisce, mi sento solo." ---
+Score: 10
+Level: ALTO
+Category: GENERIC
+Indicators: [famiglia (-1), Pattern contestuale: "non mi capisce" (+3), Pattern contestuale: "mi sento solo" (+3), Impatto emotivo pesato (+6)]
+
+--- Recommendations ---
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+  - Prova a contattare un amico o una persona di cui ti fidi
+
+
+
+--- Phrase: "Ho avuto un conflitto con la mia compagna, mi ha deluso." ---
+Score: 10
+Level: ALTO
+Category: ANGER
+Indicators: [conflitto (+3), deluso (+3), Pattern contestuale: "conflitto con" (+2), Pattern contestuale: "mi ha deluso" (+3), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+
+
+--- Phrase: "Mi sento abbandonato da tutti, è terribile." ---
+Score: 10
+Level: ALTO
+Category: GENERIC
+Indicators: [abbandonato (+4), Pattern contestuale: "mi sento abbandonato" (+4), Pattern contestuale: "è terribile" (+3), Impatto emotivo pesato (+6)]
+
+--- Recommendations ---
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+  - Ricorda che hai persone a cui puoi rivolgerti e che si preoccupano di te
+  - Se la sensazione persiste, considera di parlare con un professionista
+
+
+
+--- Phrase: "Ho perso il treno e adesso sono in ritardo per l'esame!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [perso (+2), treno (0), ritardo (+2), esame (+2), Pattern contestuale: "perso il treno" (+3), Pattern contestuale: "in ritardo" (+2), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per la situazione:
+  - Prendi un respiro profondo, puoi solo gestire quello che puoi adesso
+  - Se puoi, avvisa tempestivamente la persona con cui hai l'appuntamento/esame
+  - Concentrati sul prossimo passo invece di pensare a quello che è successo
+
+
+
+--- Phrase: "Coda infinita in autostrada, sto per impazzire!" ---
+Score: 10
+Level: ALTO
+Category: GENERIC
+Indicators: [Pattern contestuale: "sto per impazzire" (+4), Pattern contestuale: "coda infinita" (+3), Impatto emotivo pesato (+8)]
+
+--- Recommendations ---
+Consiglio per il trasporto:
+  - Prova a partire 10-15 minuti prima per evitare il rush
+  - Durante il viaggio, ascolta musica rilassante o un podcast
+
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+
+
+--- Phrase: "Oggi studio da 7 ore, non ho più energia per continuare." ---
+Score: 9
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [studio (+2), Negazione rilevata: energia (2), Pattern contestuale: "non ho più energia" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+
+
+--- Phrase: "Ho lavorato 12 ore consecutive, sono esausto." ---
+Score: 9
+Level: ALTO
+Category: FATIGUE
+Indicators: [esausto (+4), Pattern contestuale: "ore consecutive" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+
+
+--- Phrase: "Il capocommenda mi ha caricato di troppe responsabilità!" ---
+Score: 8
+Level: ALTO
+Category: WORK
+Indicators: [responsabilità (+2), Pattern contestuale: "caricato di troppe responsabilità" (+3), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per le responsabilità:
+  - Impara a dire no quando il carico è eccessivo
+  - Delega compiti quando possibile
+  - Comunica chiaramente i tuoi limiti ai superiori
+  - Ricorda che la qualità è più importante della quantità
+
+
+
+--- Phrase: "Oggi è andato bene, ma domani ho un esame importante." ---
+Score: 0
+Level: BASSO
+Category: UNIVERSITY
+Indicators: [bene (-2), esame (+2), Pattern contestuale: "ho un esame" (+2), Segnale narrativo positivo: "è andato bene" (-2), Impatto emotivo pesato (-3)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+  - Ricorda di organizzare i tuoi materiali per domani!
+
+
+
+--- Phrase: "Ho finito tutti i compiti in anticipo, ma sono stanco." ---
+Score: 4
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [finito (-2), compiti (+2), anticipo (-2), stanco (+2), Routine stressante: "tutti i compiti" (+2), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Ottimo lavoro nel completare i tuoi compiti!
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+
+
+--- Phrase: "Ho perso il treno, sono in ritardo per l'esame e sono molto frustrato!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [perso (+2), treno (0), ritardo (+2), esame (+2), frustrato (+4), Intensificatore: molto (+2), Pattern contestuale: "perso il treno" (+3), Pattern contestuale: "in ritardo" (+2), Impatto emotivo pesato (+6)]
+
+--- Recommendations ---
+Consiglio per la situazione:
+  - Prendi un respiro profondo, puoi solo gestire quello che puoi adesso
+  - Se puoi, avvisa tempestivamente la persona con cui hai l'appuntamento/esame
+  - Concentrati sul prossimo passo invece di pensare a quello che è successo
+
+
+
+--- Phrase: "Ho litigato con la mia compagna e adesso devo studiare per l'esame, sono esausto!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [litigato (+3), studiare (+2), esame (+2), esausto (+4), Pattern contestuale: "ho litigato" (+3), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+
+
+--- Phrase: "Non ho dormito bene, sono stanco e ho perso l'autobus per il lavoro." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [Negazione rilevata: dormito (1), Negazione rilevata: bene (2), stanco (+2), perso (+2), autobus (0), lavoro (+1), Pattern contestuale: "perso l'autobus" (+3), Evento quotidiano positivo: "dormito bene" (-1), Impatto emotivo pesato (+5)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+Consiglio per il sonno:
+  - Evita schermi almeno 1-2 ore prima di dormire
+  - Crea una routine serale ripetitiva (es. leggere un libro, tisana calda)
+  - Se il problema persiste per più di 2 settimane, parla con un medico
+
+Consiglio per la situazione:
+  - Prendi un respiro profondo, puoi solo gestire quello che puoi adesso
+  - Se puoi, avvisa tempestivamente la persona con cui hai l'appuntamento/esame
+  - Concentrati sul prossimo passo invece di pensare a quello che è successo
+
+
+
+--- Phrase: "Mi sento solo e oggi ho avuto una riunione terribile al lavoro." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [riunione (+1), lavoro (+1), Pattern contestuale: "riunione terribile" (+3), Pattern contestuale: "mi sento solo" (+3), Impatto emotivo pesato (+6)]
+
+--- Recommendations ---
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+  - Prova a contattare un amico o una persona di cui ti fidi
+
+
+
+--- Phrase: "Ho studiato per 6 ore, sono stanco e ho avuto un conflitto con il mio amico." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [studiato (+2), stanco (+2), conflitto (+3), amico (-1), Pattern contestuale: "conflitto con" (+2), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+
+
+--- Phrase: "Sono in panico perché ho perso il portafoglio e sono in ritardo per la riunione!" ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [panico (+6), perso (+2), ritardo (+2), riunione (+1), Pattern contestuale: "perso il portafoglio" (+3), Pattern contestuale: "in ritardo" (+2), Impatto emotivo pesato (+10)]
+
+--- Recommendations ---
+Consiglio per la situazione:
+  - Prendi un respiro profondo, puoi solo gestire quello che puoi adesso
+  - Se puoi, avvisa tempestivamente la persona con cui hai l'appuntamento/esame
+  - Concentrati sul prossimo passo invece di pensare a quello che è successo
+
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+
+
+--- Phrase: "Ho passato tutto il weekend a dormire, mi sento uno schifo per non aver concluso nulla." ---
+Score: 4
+Level: MEDIO
+Category: GENERAL_STRESS
+Indicators: [passato (-2), dormire (-1), schifo (+4), Negazione rilevata: nulla (-2), Pattern contestuale: "mi sento uno schifo" (+5), Pattern contestuale: "concluso nulla" (+3), Impatto emotivo pesato (-3)]
+
+--- Recommendations ---
+Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Il senso di colpa o l'insoddisfazione sono segnali che qualcosa non va, ma non ti definiscono
+  - Cerca di essere meno severo con te stesso e ricomincia da un piccolo passo positivo
+
+
+
+--- Phrase: "Finalmente ho capito questo argomento di matematica, non mi sembra vero!" ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [Segnale narrativo positivo: "finalmente" (-2)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+
+
+--- Phrase: "Domani parto per le vacanze, ma ho l'ansia di aver dimenticato qualcosa di importante." ---
+Score: 7
+Level: MEDIO
+Category: ANXIETY
+Indicators: [ansia (+4), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per l'ansia:
+  - Respira lentamente per alcuni minuti
+  - Concediti una breve pausa
+
+
+
+--- Phrase: "Non riesco a staccarmi dal telefono, passo le ore sui social e mi sento in colpa." ---
+Score: 10
+Level: ALTO
+Category: GENERAL_STRESS
+Indicators: [telefono (+1), social (+1), colpa (+3), Pattern contestuale: "non riesco a staccarmi" (+3), Pattern contestuale: "mi sento in colpa" (+4)]
+
+--- Recommendations ---
+Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Il senso di colpa o l'insoddisfazione sono segnali che qualcosa non va, ma non ti definiscono
+  - Cerca di essere meno severo con te stesso e ricomincia da un piccolo passo positivo
+
+Consiglio per il benessere digitale:
+  - Prova a impostare dei timer di utilizzo per le app che ti distraggono di più
+  - Metti il telefono in un'altra stanza quando hai bisogno di concentrarti o riposare
+  - Sostituisci il tempo online con un'attività manuale o una breve passeggiata
+
+
+
+--- Phrase: "Oggi ho mangiato malissimo e ho saltato la palestra, mi sento un fallito." ---
+Score: 9
+Level: ALTO
+Category: GENERAL_STRESS
+Indicators: [malissimo (+5), palestra (-1), fallito (+4), Evento quotidiano positivo: "palestra" (-1), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Se vuoi, puoi iniziare con piccoli passaggi invece di pensare a tutto subito
+
+
+
+--- Phrase: "Ho perso i dati del computer, il backup non funziona, sto per impazzire!" ---
+Score: 10
+Level: ALTO
+Category: GENERIC
+Indicators: [perso (+2), Pattern contestuale: "sto per impazzire" (+4), Impatto emotivo pesato (+8)]
+
+--- Recommendations ---
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+
+
+--- Phrase: "Il professore non ha spiegato bene gli argomenti e all'esame mi ha chiesto cose fuori programma, sono disperato." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [professore (+1), Negazione rilevata: bene (2), esame (+2), programma (+1), disperato (+5), Pattern contestuale: "non ha spiegato bene" (+3), Pattern contestuale: "fuori programma" (+3), Impatto emotivo pesato (+5)]
+
+--- Recommendations ---
+Consiglio per l'esame ingiusto:
+  - Confrontati con i rappresentanti degli studenti o i colleghi di corso
+  - Cerca vecchie prove d'esame per capire lo standard reale del docente
+  - Non colpevolizzarti per una bocciatura dovuta a richieste fuori programma
+
+
+
+--- Phrase: "Continuo a studiare giorno e notte ma i miei voti non migliorano, credo che lascerò l'università." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [studiare (+2), notte (0), università (+1), Pattern contestuale: "lascerò l'università" (+4), Pattern contestuale: "voti non migliorano" (+3)]
+
+--- Recommendations ---
+Consiglio per il percorso accademico:
+  - Non prendere decisioni drastiche sotto forte stress
+  - Prenota un colloquio con il servizio di counseling universitario
+  - Valuta di cambiare metodo di studio, magari l'attuale non si adatta a te
+
+
+
+--- Phrase: "Il relatore non risponde alle mie email da settimane e la scadenza per la consegna della tesi si avvicina." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [relatore (+1), email (+1), scadenza (+2), tesi (+2), Pattern contestuale: "non risponde alle mie email" (+3), Pattern contestuale: "consegna della tesi" (+3), Stress prolungato nel tempo: "da settimane" (+2), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per la tesi:
+  - Recati di persona al ricevimento del professore, le email spesso si perdono
+  - Se l'assenza si prolunga eccessivamente, contatta il coordinatore didattico
+  - Nel frattempo avanza in autonomia con la ricerca bibliografica
+
+Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+
+
+--- Phrase: "Il mio capo continua ad aggiungermi task urgenti all'ultimo minuto e io devo sempre fare gli straordinari." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [capo (+1), task (+2), urgenti (+2), Intensificatore: sempre (+2), straordinari (+2), Pattern contestuale: "fare gli straordinari" (+3), Pattern contestuale: "all'ultimo minuto" (+2), Pattern contestuale: "task urgenti" (+3)]
+
+--- Recommendations ---
+Consiglio per i task urgenti:
+  - Chiedi al capo di definire chiaramente le vere priorità per evitare l'effetto 'tutto urgente'
+  - Quando arriva una richiesta all'ultimo minuto, chiedi quale altro task può essere posticipato
+  - Stabilisci dei confini chiari sull'orario di disconnessione lavorativa
+
+
+
+--- Phrase: "Non so come gestire il rapporto con i miei colleghi, non collaborano e mi lasciano sempre il lavoro più pesante." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [colleghi (+1), Negazione rilevata: collaborano (1), Intensificatore: sempre (+2), lavoro (+1), pesante (+2), Pattern contestuale: "lavoro più pesante" (+3), Pattern contestuale: "non collaborano" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per i colleghi non collaborativi:
+  - Tieni traccia per iscritto delle assegnazioni e del tuo lavoro svolto
+  - Comunica in modo assertivo ai colleghi quali sono i confini del tuo ruolo
+  - Se il problema persiste, coinvolgi un superiore per riequilibrare i carichi
+
+
+
+--- Phrase: "Ho paura di non superare il periodo di prova, il carico di lavoro è insopportabile e nessuno mi affianca." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [paura (+3), prova (+1), carico (+2), lavoro (+1), Negazione rilevata: affianca (1), Pattern contestuale: "nessuno mi affianca" (+3), Pattern contestuale: "periodo di prova" (+2), Pattern contestuale: "ho paura" (+3), Impatto emotivo pesato (+7)]
+
+--- Recommendations ---
+Consiglio per il periodo di prova:
+  - È normale sentirsi insicuri all'inizio, stai imparando un nuovo ruolo
+  - Chiedi proattivamente feedback al tuo manager o a un collega senior
+  - Esprimi chiaramente la necessità di avere maggior affiancamento sui processi nuovi
+
+
+
+--- Phrase: "Sono in ritardo con la consegna della tesi e il mio relatore non è disponibile, sto per impazzire." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [ritardo (+2), tesi (+2), relatore (+1), Pattern contestuale: "consegna della tesi" (+3), Pattern contestuale: "sto per impazzire" (+4), Pattern contestuale: "in ritardo" (+2), Impatto emotivo pesato (+12)]
+
+--- Recommendations ---
+Consiglio per il trasporto:
+  - Prova a partire 10-15 minuti prima per evitare il rush
+  - Durante il viaggio, ascolta musica rilassante o un podcast
+
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+
+
+--- Phrase: "Non riesco a studiare per l'esame, la materia è troppo difficile e gli appunti sono mancanti." ---
+Score: 7
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [Negazione rilevata: studiare (-2), esame (+2), difficile (+2), Intensificatore: troppo (+2), appunti (+1), mancanti (+2)]
+
+--- Recommendations ---
+Consiglio per la materia:
+  - Chiedi aiuto ai compagni o al professore, nessuno nasce esperto
+  - Prova a studiare con un gruppo di studio
+  - Usa risorse aggiuntive: video online, libri, appunti di altri studenti
+
+Consiglio per lo studio:
+  - Chiedi agli amici/compagni di condividere i loro appunti
+  - Chiedi al professore se ci sono materiali aggiuntivi o libri consigliati
+  - Prova a cercare video online che spiegano gli argomenti che non capisci
+
+
+
+--- Phrase: "Ho fallito l'esame per la terza volta, il professore è troppo severo e mi arrendo." ---
+Score: 9
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [fallito (+4), esame (+2), professore (+1), Intensificatore: troppo (+2)]
+
+--- Recommendations ---
+Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Se vuoi, puoi iniziare con piccoli passaggi invece di pensare a tutto subito
+
+Consiglio per il professore:
+  - Ricorda che il professore è lì per insegnarti, non per spaventarti
+  - Prova a fare una domanda o chiedere un chiarimento, spesso è meno severo di quanto sembra
+  - Parla con i tuoi compagni, probabilmente hanno le stesse tue sensazioni
+
+
+
+--- Phrase: "Sono fuori corso da tre anni e i miei voti non migliorano, voglio abbandonare l'università." ---
+Score: 7
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [università (+1), Pattern contestuale: "voti non migliorano" (+3), Pattern contestuale: "fuori corso" (+3)]
+
+--- Recommendations ---
+Consiglio per l'università:
+  - Parla con un tutor o con l'ufficio orientamento per organizzare un piano
+  - Concentrati su pochi esami per volta invece di accumularne troppi
+  - Ricorda che molti studenti sono fuori corso, non è una vergogna
+
+Consiglio per il percorso accademico:
+  - Non prendere decisioni drastiche sotto forte stress
+  - Prenota un colloquio con il servizio di counseling universitario
+  - Valuta di cambiare metodo di studio, magari l'attuale non si adatta a te
+
+
+
+--- Phrase: "Ambiente di lavoro estremamente tossico, i colleghi non collaborano e il mio stipendio è troppo basso." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [lavoro (+1), Intensificatore: estremamente (+2), colleghi (+1), Negazione rilevata: collaborano (1), stipendio (0), Intensificatore: troppo (+2), Pattern contestuale: "non collaborano" (+3)]
+
+--- Recommendations ---
+Consiglio per i colleghi non collaborativi:
+  - Tieni traccia per iscritto delle assegnazioni e del tuo lavoro svolto
+  - Comunica in modo assertivo ai colleghi quali sono i confini del tuo ruolo
+  - Se il problema persiste, coinvolgi un superiore per riequilibrare i carichi
+
+Consiglio per lo stipendio:
+  - Se pensi che il tuo stipendio non sia adeguato, prepara un elenco dei tuoi risultati per chiedere un aumento
+  - Valuta anche opportunità di lavoro alternative
+
+Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+
+
+--- Phrase: "Straordinari continui ogni sera, non ce la faccio più, voglio mollare il lavoro." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [straordinari (+2), sera (0), lavoro (+1), Pattern contestuale: "voglio mollare il lavoro" (+4), Pattern contestuale: "straordinari continui" (+3), Pattern contestuale: "non ce la faccio più" (+4), Impatto emotivo pesato (+7)]
+
+--- Recommendations ---
+Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+Consiglio per gli straordinari:
+  - Parla con il capo per capire se questa situazione è temporanea o permanente
+  - Ricorda che il riposo è fondamentale per la tua produttività a lungo termine
+  - Se la situazione è insostenibile, valuta alternative
+
+Consiglio per il lavoro:
+  - Prendi tempo per valutare bene le tue opzioni, non prendere decisioni affrettate per lo stress
+  - Parla con qualcuno di cui ti fidi per avere un parere esterno
+  - Se decidi di cambiare, inizia a cercare alternative in modo organizzato
+
+
+
+--- Phrase: "Ho un meeting importante domani con clienti difficili e il mio progetto è bloccato." ---
+Score: 9
+Level: ALTO
+Category: WORK
+Indicators: [meeting (+1), clienti (+1), progetto (+1), bloccato (+2), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per il progetto:
+  - Parla con il tuo capo o con i colleghi per chiedere aiuto o chiarimenti
+  - Fai una lista dei passaggi che ti bloccano per affrontarli uno alla volta
+  - A volte prendersi una pausa aiuta a vedere le cose da un'altra prospettiva
+
+Consiglio per i clienti difficili:
+  - Prepara bene i punti da discutere prima della riunione
+  - Rimani calmo e professionale, anche se l'altra persona si agita
+  - Prendi appunti per ricordarti i dettagli importanti
+
+
+
+--- Phrase: "Mi hanno aggiunto troppe responsabilità all'ultimo minuto, il carico di lavoro è insopportabile." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [responsabilità (+2), carico (+2), lavoro (+1), Pattern contestuale: "all'ultimo minuto" (+2), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per le responsabilità:
+  - Impara a dire no quando il carico è eccessivo
+  - Delega compiti quando possibile
+  - Comunica chiaramente i tuoi limiti ai superiori
+  - Ricorda che la qualità è più importante della quantità
+
+Consiglio per i task urgenti:
+  - Chiedi al capo di definire chiaramente le vere priorità per evitare l'effetto 'tutto urgente'
+  - Quando arriva una richiesta all'ultimo minuto, chiedi quale altro task può essere posticipato
+  - Stabilisci dei confini chiari sull'orario di disconnessione lavorativa
+
+
+
+--- Phrase: "Ho l'orale di diritto privato domani e il professore boccia tutti, sono in panico assoluto." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [professore (+1), panico (+6), Impatto emotivo pesato (+6)]
+
+--- Recommendations ---
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+Consiglio per l'esame orale:
+  - Prova a ripetere ad alta voce simulando la situazione d'esame
+  - Fai esercizi di respirazione profonda prima di parlare
+  - Ricorda che una scena muta può capitare a tutti, non definisce la tua intelligenza
+
+
+
+--- Phrase: "Non riesco a memorizzare queste diapositive, la materia è incomprensibile e mi sento un incapace." ---
+Score: 0
+Level: INCERTO
+Category: UNCERTAIN
+Indicators: []
+
+--- Recommendations ---
+Non ho capito bene il tuo messaggio
+  - Prova a descrivere come ti senti usando più dettagli
+
+
+
+--- Phrase: "Terzo tentativo per questo esame e ho preso di nuovo un voto basso, la mia autostima è a zero." ---
+Score: 4
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [esame (+2), voto (0), Pattern contestuale: "voto basso" (+2)]
+
+--- Recommendations ---
+Consiglio per l'esame:
+  - Non definirti per un singolo voto, è solo un momento
+  - Analizza gli errori per capire dove hai sbagliato e come migliorare
+  - Parla con il professore per chiedere chiarimenti o consigli
+
+
+
+--- Phrase: "Il docente ha spiegato malissimo e pretende che sappiamo a memoria tutto il libro, è ingiusto." ---
+Score: 8
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [docente (+1), malissimo (+5), libro (0), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+Livello di stress alto:
+  - Valuta una pausa immediata di almeno 15-30 minuti
+  - Se possibile, allontanati dalla situazione stressante
+
+
+
+--- Phrase: "Non ho passato lo scritto per mezzo punto, la delusione è indescrivibile." ---
+Score: 7
+Level: MEDIO
+Category: GENERIC
+Indicators: [Negazione rilevata: passato (2), mezzo (0), Pattern contestuale: "non ho passato" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per l'esame:
+  - Non definirti per un singolo voto, è solo un momento
+  - Analizza gli errori per capire dove hai sbagliato e come migliorare
+  - Parla con il professore per chiedere chiarimenti o consigli
+
+
+
+--- Phrase: "Sessione estiva terribile: 4 esami in due settimane, sto studiando 15 ore al giorno e sono esausto." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [sessione (+2), esami (+3), esausto (+4), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+  - Prendi una pausa significativa per riposarti
+
+Consiglio per la sessione:
+  - Non cercare di fare tutto: seleziona le priorità vere per questa sessione
+  - Ricorda che accettare un voto più basso a volte salva la salute mentale
+  - Fai pause tattiche: studiare 15 ore al giorno riduce solo il rendimento
+
+
+
+--- Phrase: "Ho fatto scena muta all'esame, il professore mi ha umiliato davanti a tutti i miei colleghi." ---
+Score: 4
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [esame (+2), professore (+1), colleghi (+1)]
+
+--- Recommendations ---
+Consiglio per l'esame orale:
+  - Prova a ripetere ad alta voce simulando la situazione d'esame
+  - Fai esercizi di respirazione profonda prima di parlare
+  - Ricorda che una scena muta può capitare a tutti, non definisce la tua intelligenza
+
+
+
+--- Phrase: "Questo esame è un incubo, gli appunti non hanno senso e non so da dove iniziare a studiare." ---
+Score: 5
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [esame (+2), appunti (+1), studiare (+2)]
+
+--- Recommendations ---
+Consiglio per l'ansia accademica:
+  - Separa il tuo valore personale dal tuo rendimento accademico
+  - Rifare un corso ti darà solo basi più solide per il futuro
+  - Concentrati sul processo di apprendimento, non solo sul risultato finale
+
+
+
+--- Phrase: "Sono terrorizzato dall'idea di dover rifare questo corso l'anno prossimo." ---
+Score: 7
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [terrorizzato (+4), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per l'ansia accademica:
+  - Separa il tuo valore personale dal tuo rendimento accademico
+  - Rifare un corso ti darà solo basi più solide per il futuro
+  - Concentrati sul processo di apprendimento, non solo sul risultato finale
+
+
+
+--- Phrase: "Mi sento paralizzato dall'ansia da prestazione ogni volta che mi siedo davanti alla commissione d'esame." ---
+Score: 9
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [ansia (+4), esame (+2), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per l'ansia accademica:
+  - Separa il tuo valore personale dal tuo rendimento accademico
+  - Rifare un corso ti darà solo basi più solide per il futuro
+  - Concentrati sul processo di apprendimento, non solo sul risultato finale
+
+
+
+--- Phrase: "Il relatore mi ha bocciato il primo capitolo dopo mesi di lavoro, voglio solo piangere." ---
+Score: 9
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [relatore (+1), lavoro (+1), Pattern contestuale: "bocciato" (+3), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per l'esame:
+  - Non definirti per un singolo voto, è solo un momento
+  - Analizza gli errori per capire dove hai sbagliato e come migliorare
+  - Parla con il professore per chiedere chiarimenti o consigli
+
+Consiglio per il lavoro:
+  - Organizza le attività per priorità (es. matrice di Eisenhower)
+  - Evita il multitasking: concentrati su un compito alla volta
+  - Fai una pausa di 5-10 minuti ogni ora
+
+
+
+--- Phrase: "Nessuno mi risponde in segreteria e rischio di non potermi iscrivere all'appello di laurea." ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [laurea (0)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+
+
+--- Phrase: "Vedo tutti i miei amici laurearsi e io sono rimasto bloccato, mi sento un fallimento totale." ---
+Score: 10
+Level: ALTO
+Category: GENERIC
+Indicators: [amici (-1), bloccato (+2), fallimento (+4), Pattern contestuale: "mi sento un fallimento" (+4), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Se vuoi, puoi iniziare con piccoli passaggi invece di pensare a tutto subito
+
+Consiglio per l'ansia accademica:
+  - Separa il tuo valore personale dal tuo rendimento accademico
+  - Rifare un corso ti darà solo basi più solide per il futuro
+  - Concentrati sul processo di apprendimento, non solo sul risultato finale
+
+
+
+--- Phrase: "Ho perso ogni motivazione, studiare è diventato una tortura e credo che lascerò l'università per sempre." ---
+Score: 9
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [perso (+2), studiare (+2), università (+1), Pattern contestuale: "lascerò l'università" (+4)]
+
+--- Recommendations ---
+Consiglio per il percorso accademico:
+  - Non prendere decisioni drastiche sotto forte stress
+  - Prenota un colloquio con il servizio di counseling universitario
+  - Valuta di cambiare metodo di studio, magari l'attuale non si adatta a te
+
+
+
+--- Phrase: "La scadenza per la consegna della tesi è dopodomani e il software mi ha appena cancellato metà del lavoro!" ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [scadenza (+2), tesi (+2), lavoro (+1), Pattern contestuale: "consegna della tesi" (+3), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+
+
+--- Phrase: "Sono fuori corso da talmente tanto tempo che provo vergogna a incontrare i miei ex compagni di studio." ---
+Score: 5
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [studio (+2), Pattern contestuale: "fuori corso" (+3)]
+
+--- Recommendations ---
+Consiglio per l'università:
+  - Parla con un tutor o con l'ufficio orientamento per organizzare un piano
+  - Concentrati su pochi esami per volta invece di accumularne troppi
+  - Ricorda che molti studenti sono fuori corso, non è una vergogna
+
+
+
+--- Phrase: "Il professore non si è presentato al ricevimento e non mi ha nemmeno avvisato, ho perso un'intera giornata." ---
+Score: 3
+Level: MEDIO
+Category: UNIVERSITY
+Indicators: [professore (+1), perso (+2)]
+
+--- Recommendations ---
+Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+Livello di stress moderato:
+  - Alterna attività e recupero
+  - Fai una breve pausa di 5-10 minuti
+
+
+
+--- Phrase: "Non riesco a trovare materiale bibliografico e il mio tutor è completamente sparito nel nulla." ---
+Score: 4
+Level: MEDIO
+Category: GENERAL_STRESS
+Indicators: [Intensificatore: completamente (+2), nulla (+2)]
+
+--- Recommendations ---
+Consiglio per lo stress:
+  - Concediti una breve pausa
+  - Respira lentamente per qualche minuto
+
+
+
+--- Phrase: "Vorrei mollare tutto, i voti non migliorano nonostante io non abbia più una vita sociale." ---
+Score: 3
+Level: MEDIO
+Category: GENERIC
+Indicators: [Pattern contestuale: "voti non migliorano" (+3)]
+
+--- Recommendations ---
+Consiglio per il benessere digitale:
+  - Prova a impostare dei timer di utilizzo per le app che ti distraggono di più
+  - Metti il telefono in un'altra stanza quando hai bisogno di concentrarti o riposare
+  - Sostituisci il tempo online con un'attività manuale o una breve passeggiata
+
+Consiglio per il percorso accademico:
+  - Non prendere decisioni drastiche sotto forte stress
+  - Prenota un colloquio con il servizio di counseling universitario
+  - Valuta di cambiare metodo di studio, magari l'attuale non si adatta a te
+
+
+
+--- Phrase: "L'idea della discussione della tesi mi provoca veri e propri attacchi di panico." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [discussione (+2), tesi (+2), panico (+6), Pattern contestuale: "attacchi di panico" (+5), Impatto emotivo pesato (+6)]
+
+--- Recommendations ---
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+Consiglio per il panico:
+  - Cerca subito un luogo tranquillo e siediti
+  - Respira lentamente: inspira per 4 secondi, trattieni per 2, espira per 6
+  - Se la sensazione persiste, chiedi aiuto a qualcuno vicino
+
+
+
+--- Phrase: "Il cliente ha cambiato le specifiche del progetto ieri sera e la scadenza è stamattina, sto impazzendo." ---
+Score: 8
+Level: ALTO
+Category: WORK
+Indicators: [cliente (+1), progetto (+1), sera (0), scadenza (+2), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+
+
+--- Phrase: "Lavoro 10 ore al giorno e non è mai abbastanza, il carico di lavoro è semplicemente disumano." ---
+Score: 3
+Level: MEDIO
+Category: WORK
+Indicators: [lavoro (+1), Attenuatore: abbastanza (-1), Negazione rilevata: carico (-2), lavoro (+1), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per il lavoro:
+  - Organizza le attività per priorità (es. matrice di Eisenhower)
+  - Evita il multitasking: concentrati su un compito alla volta
+  - Fai una pausa di 5-10 minuti ogni ora
+
+
+
+--- Phrase: "Il server di produzione è andato giù, il capo urla e nessuno sa come risolvere il problema." ---
+Score: 6
+Level: MEDIO
+Category: WORK
+Indicators: [giù (+2), capo (+1), Evento quotidiano positivo: "riso" (-1), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+Consiglio per le emergenze tecniche:
+  - La tecnologia può fallire: non farti prendere dal panico personale
+  - Segnala subito il problema ai tecnici o ai superiori in modo trasparente
+  - Affronta un problema tecnico alla volta procedendo metodicamente
+
+
+
+--- Phrase: "Mi costringono a fare straordinari non pagati, mi sento sfruttato e completamente esaurito." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [straordinari (+2), esaurito (+4), Intensificatore: completamente (+2), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per i limiti lavorativi:
+  - È fondamentale far rispettare i confini del proprio orario lavorativo
+  - Informati sui tuoi diritti contrattuali e parlane con un sindacato se necessario
+  - Ricorda che dire 'no' al lavoro extra non retribuito è un tuo diritto
+
+
+
+--- Phrase: "Ho troppe responsabilità e zero potere decisionale, è la ricetta perfetta per l'esaurimento nervoso." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [responsabilità (+2), nervoso (+3), Pattern contestuale: "esaurimento nervoso" (+5), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per le responsabilità:
+  - Impara a dire no quando il carico è eccessivo
+  - Delega compiti quando possibile
+  - Comunica chiaramente i tuoi limiti ai superiori
+  - Ricorda che la qualità è più importante della quantità
+
+
+
+--- Phrase: "Oggi ho dovuto coprire il turno di due colleghi malati, non ho mangiato e mi tremano le mani dallo stress." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [colleghi (+1), stress (+3), Pattern contestuale: "mi tremano le mani" (+3), Routine stressante: "non ho mangiato" (+2), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per la routine:
+  - Cerca di fare pause regolari per mangiare, anche veloci
+  - Porta con te spuntini sani (frutta, yogurt, noci)
+
+
+
+--- Phrase: "Il progetto è in ritardo di mesi, i fondi sono finiti e io non dormo la notte per l'ansia." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [progetto (+1), ritardo (+2), Negazione rilevata: notte (0), ansia (+4), Pattern contestuale: "in ritardo" (+2), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per il trasporto:
+  - Prova a partire 10-15 minuti prima per evitare il rush
+  - Durante il viaggio, ascolta musica rilassante o un podcast
+
+
+
+--- Phrase: "Continuano ad aggiungermi task urgenti all'ultimo minuto come se io non avessi una vita privata." ---
+Score: 9
+Level: ALTO
+Category: WORK
+Indicators: [task (+2), urgenti (+2), Pattern contestuale: "all'ultimo minuto" (+2), Pattern contestuale: "task urgenti" (+3)]
+
+--- Recommendations ---
+Consiglio per i task urgenti:
+  - Chiedi al capo di definire chiaramente le vere priorità per evitare l'effetto 'tutto urgente'
+  - Quando arriva una richiesta all'ultimo minuto, chiedi quale altro task può essere posticipato
+  - Stabilisci dei confini chiari sull'orario di disconnessione lavorativa
+
+
+
+--- Phrase: "Sono rientrato dalle ferie e ho trovato 400 email non lette, voglio licenziarmi all'istante." ---
+Score: 3
+Level: MEDIO
+Category: WORK
+Indicators: [email (+1), Negazione rilevata: licenziarmi (-4), Pattern contestuale: "licenziarmi all'istante" (+6)]
+
+--- Recommendations ---
+Consiglio per il lavoro:
+  - Organizza le attività per priorità
+  - Evita il multitasking
+
+Livello di stress moderato:
+  - Alterna attività e recupero
+  - Fai una breve pausa di 5-10 minuti
+
+
+
+--- Phrase: "La scadenza del bando è tra un'ora e il portale governativo è bloccato, potremmo perdere milioni." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [scadenza (+2), bloccato (+2), Impatto emotivo pesato (+8)]
+
+--- Recommendations ---
+Consiglio per le scadenze:
+  - Concentrati su quello che è strettamente necessario per le scadenze più vicine
+  - Chiedi al capo se è possibile posticipare alcune cose se davvero non ce la fai
+  - Suddividi il lavoro in piccoli passaggi per non sentirti sopraffatto
+
+Consiglio per le emergenze tecniche:
+  - La tecnologia può fallire: non farti prendere dal panico personale
+  - Segnala subito il problema ai tecnici o ai superiori in modo trasparente
+  - Affronta un problema tecnico alla volta procedendo metodicamente
+
+
+
+--- Phrase: "Il mio manager mi micromanaggia costantemente, non ho un minimo di autonomia e sono frustrato." ---
+Score: 7
+Level: MEDIO
+Category: WORK
+Indicators: [manager (+1), frustrato (+4), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la gestione del ruolo:
+  - Cerca di costruire fiducia comunicando proattivamente lo stato dei tuoi task
+  - Chiedi un feedback 1-to-1 formale sulle tue prospettive di crescita
+  - Metti per iscritto gli accordi sulle deleghe e responsabilità
+
+
+
+--- Phrase: "L'ambiente di lavoro è un covo di vipere, i colleghi parlano alle spalle e non collaborano mai." ---
+Score: 6
+Level: MEDIO
+Category: WORK
+Indicators: [lavoro (+1), colleghi (+1), Negazione rilevata: collaborano (1), Pattern contestuale: "non collaborano" (+3)]
+
+--- Recommendations ---
+Consiglio per i colleghi non collaborativi:
+  - Tieni traccia per iscritto delle assegnazioni e del tuo lavoro svolto
+  - Comunica in modo assertivo ai colleghi quali sono i confini del tuo ruolo
+  - Se il problema persiste, coinvolgi un superiore per riequilibrare i carichi
+
+Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+
+
+--- Phrase: "Sono stato scavalcato per la promozione da uno che lavora metà di me, la rabbia è incontenibile." ---
+Score: 6
+Level: MEDIO
+Category: WORK
+Indicators: [promozione (0), rabbia (+4), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la gestione del ruolo:
+  - Cerca di costruire fiducia comunicando proattivamente lo stato dei tuoi task
+  - Chiedi un feedback 1-to-1 formale sulle tue prospettive di crescita
+  - Metti per iscritto gli accordi sulle deleghe e responsabilità
+
+
+
+--- Phrase: "Il periodo di prova sta finendo e il mio supervisore non mi ha fatto mezzo complimento, ho il terrore di essere licenziato." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [prova (+1), mezzo (0), licenziato (+4), Pattern contestuale: "periodo di prova" (+2), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per il periodo di prova:
+  - È normale sentirsi insicuri all'inizio, stai imparando un nuovo ruolo
+  - Chiedi proattivamente feedback al tuo manager o a un collega senior
+  - Esprimi chiaramente la necessità di avere maggior affiancamento sui processi nuovi
+
+
+
+--- Phrase: "Ho sollevato un problema di sicurezza e mi hanno isolato, mi sento completamente solo in ufficio." ---
+Score: 5
+Level: MEDIO
+Category: WORK
+Indicators: [Intensificatore: completamente (+2), ufficio (+1), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per le emergenze tecniche:
+  - La tecnologia può fallire: non farti prendere dal panico personale
+  - Segnala subito il problema ai tecnici o ai superiori in modo trasparente
+  - Affronta un problema tecnico alla volta procedendo metodicamente
+
+
+
+--- Phrase: "Il capo ha preso il merito del mio lavoro davanti al direttore generale, sono disgustato." ---
+Score: 3
+Level: MEDIO
+Category: WORK
+Indicators: [capo (+1), lavoro (+1), direttore (+1)]
+
+--- Recommendations ---
+Consiglio per l'ambiente tossico:
+  - Documenta sempre il tuo lavoro e le comunicazioni via email
+  - Mantieni una distanza emotiva professionale, non farti coinvolgere nelle dinamiche tossiche
+  - Se la situazione è grave, contatta HR o valuta seriamente di cercare altrove
+
+
+
+--- Phrase: "Ho dovuto gestire un cliente maleducato e aggressivo per ore senza alcun supporto aziendale." ---
+Score: 2
+Level: BASSO
+Category: WORK
+Indicators: [cliente (+1), aziendale (+1)]
+
+--- Recommendations ---
+Consiglio per il lavoro:
+  - Organizza le attività per priorità
+  - Evita il multitasking
+
+
+
+--- Phrase: "Mi hanno negato le ferie per la terza volta di fila a causa di 'emergenze aziendali'." ---
+Score: 0
+Level: INCERTO
+Category: UNCERTAIN
+Indicators: []
+
+--- Recommendations ---
+Non ho capito bene il tuo messaggio
+  - Prova a descrivere come ti senti usando più dettagli
+
+
+
+--- Phrase: "Non vengo pagato abbastanza per sopportare questo clima di terrore psicologico quotidiano." ---
+Score: 7
+Level: MEDIO
+Category: GENERIC
+Indicators: [Attenuatore: abbastanza (-1), clima (0), Pattern contestuale: "clima di terrore" (+5), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Mantieni un buon equilibrio tra attività e riposo
+
+
+
+--- Phrase: "Ho pianto in bagno per la frustrazione dopo l'ennesima riunione in cui mi hanno trattato a pesci in faccia." ---
+Score: 3
+Level: MEDIO
+Category: WORK
+Indicators: [riunione (+1), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per il lavoro:
+  - Organizza le attività per priorità (es. matrice di Eisenhower)
+  - Evita il multitasking: concentrati su un compito alla volta
+  - Fai una pausa di 5-10 minuti ogni ora
+
+
+
+--- Phrase: "Treno cancellato per colpa della neve, ho perso la coincidenza e adesso salterò un colloquio di lavoro vitale." ---
+Score: 8
+Level: ALTO
+Category: WORK
+Indicators: [treno (0), colpa (+3), neve (+1), perso (+2), colloquio (+1), lavoro (+1)]
+
+--- Recommendations ---
+Consiglio emotivo:
+  - È normale sentirsi così a volte, non definirti per un singolo episodio
+  - Prova a parlare di come ti senti con qualcuno di cui ti fidi
+  - Il senso di colpa o l'insoddisfazione sono segnali che qualcosa non va, ma non ti definiscono
+  - Cerca di essere meno severo con te stesso e ricomincia da un piccolo passo positivo
+
+Consiglio per il clima:
+  - Indossa scarpe antiscivolo e copriti bene
+  - Evita spostamenti non necessari se la strada è scivolosa
+
+
+
+--- Phrase: "C'è un'afa asfissiante in ufficio perché l'aria condizionata è rotta, mi sento svenire dalla stanchezza." ---
+Score: 10
+Level: ALTO
+Category: WORK
+Indicators: [afa (+2), ufficio (+1), stanchezza (+3), Pattern contestuale: "afa" (+2), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per il clima:
+  - Idratati regolarmente con acqua fresca (circa 2 litri al giorno)
+  - Resta in luoghi freschi, evita l'esposizione diretta al sole nelle ore più calde
+  - Indossa abiti leggeri e traspiranti
+
+Consiglio per il lavoro:
+  - Organizza le attività per priorità (es. matrice di Eisenhower)
+  - Evita il multitasking: concentrati su un compito alla volta
+  - Fai una pausa di 5-10 minuti ogni ora
+
+
+
+--- Phrase: "Non dormo da due giorni per preparare la presentazione e stamattina ho pure forato una gomma dell'auto." ---
+Score: 6
+Level: MEDIO
+Category: WORK
+Indicators: [presentazione (+1), Pattern contestuale: "non dormo da" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per il lavoro:
+  - Organizza le attività per priorità
+  - Evita il multitasking
+
+Livello di stress moderato:
+  - Alterna attività e recupero
+  - Fai una breve pausa di 5-10 minuti
+
+
+
+--- Phrase: "Ho fatto le tre di notte sui libri, stamattina fa un freddo cane e l'autobus mi ha lasciato a piedi." ---
+Score: 2
+Level: BASSO
+Category: UNIVERSITY
+Indicators: [notte (0), libri (0), freddo (+2), autobus (0)]
+
+--- Recommendations ---
+Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+
+
+--- Phrase: "Sono in ritardo per l'esame, c'è un traffico infernale e la mia ansia ha raggiunto livelli insostenibili." ---
+Score: 10
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [ritardo (+2), esame (+2), traffico (+1), ansia (+4), Pattern contestuale: "in ritardo" (+2), Impatto emotivo pesato (+7)]
+
+--- Recommendations ---
+Consiglio per il trasporto:
+  - Prova a partire 10-15 minuti prima per evitare il rush
+  - Durante il viaggio, ascolta musica rilassante o un podcast
+
+
+
+--- Phrase: "Ho litigato furiosamente con il mio partner perché il lavoro mi sta assorbendo ogni energia vitale." ---
+Score: 7
+Level: MEDIO
+Category: WORK
+Indicators: [litigato (+3), lavoro (+1), energia (-2), Pattern contestuale: "ho litigato" (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+
+
+--- Phrase: "Il mio computer si è rotto perdendo gli appunti, piove a dirotto e non ho i soldi per comprarne uno nuovo." ---
+Score: 1
+Level: BASSO
+Category: UNIVERSITY
+Indicators: [appunti (+1)]
+
+--- Recommendations ---
+Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+
+
+--- Phrase: "Sopravvivo a caffè e ansia, non ho più il controllo della mia vita tra università e lavoretti serali." ---
+Score: 8
+Level: ALTO
+Category: UNIVERSITY
+Indicators: [ansia (+4), università (+1), Impatto emotivo pesato (+3)]
+
+--- Recommendations ---
+Consiglio per lo studio:
+  - Organizza lo studio in piccoli obiettivi
+  - Usa la tecnica del Pomodoro
+
+Livello di stress alto:
+  - Valuta una pausa immediata di almeno 15-30 minuti
+  - Se possibile, allontanati dalla situazione stressante
+
+
+
+--- Phrase: "Mio padre sta male, io ho la febbre ma devo comunque finire questa maledetta relazione tecnica per domani." ---
+Score: 5
+Level: MEDIO
+Category: GENERAL_STRESS
+Indicators: [male (+3), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per lo stress:
+  - Concediti una breve pausa
+  - Respira lentamente per qualche minuto
+
+
+
+--- Phrase: "Sono così stanco che ieri mi sono addormentato in metro e ho saltato la fermata per arrivare in dipartimento." ---
+Score: 4
+Level: MEDIO
+Category: FATIGUE
+Indicators: [stanco (+2), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+
+
+--- Phrase: "Ho un senso di angoscia costante nel petto e non riesco a respirare bene, ho troppa paura del futuro." ---
+Score: 10
+Level: ALTO
+Category: ANXIETY
+Indicators: [angoscia (+4), bene (-2), paura (+3), Intensificatore: troppa (+2), Sintomo fisico da stress: "non riesco a respirare" (+3), Impatto emotivo pesato (+9)]
+
+--- Recommendations ---
+Consiglio per l'ansia:
+  - Respira lentamente per alcuni minuti
+  - Allontanati temporaneamente dalla situazione stressante
+
+
+
+--- Phrase: "Mi sento agitato senza motivo da tre giorni, è come se dovesse succedere qualcosa di terribile da un momento all'altro." ---
+Score: 10
+Level: ALTO
+Category: ANXIETY
+Indicators: [agitato (+3), Pattern contestuale: "mi sento agitato" (+3), Impatto emotivo pesato (+5)]
+
+--- Recommendations ---
+Consiglio per l'ansia:
+  - Respira lentamente per alcuni minuti
+  - Allontanati temporaneamente dalla situazione stressante
+
+
+
+--- Phrase: "Ho litigato furiosamente con il mio padrone di casa e l'odio che provo in questo momento è indescrivibile." ---
+Score: 10
+Level: ALTO
+Category: ANGER
+Indicators: [litigato (+3), casa (0), odio (+5), Pattern contestuale: "ho litigato" (+3), Impatto emotivo pesato (+4)]
+
+--- Recommendations ---
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+
+
+
+--- Phrase: "Sono arrabbiato nero perché mi hanno rubato la bicicletta e la polizia non fa nulla, è una vergogna!" ---
+Score: 4
+Level: MEDIO
+Category: ANGER
+Indicators: [arrabbiato (+4), Negazione rilevata: nulla (-2), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la rabbia:
+  - Allontanati per qualche minuto dalla situazione
+  - Respira lentamente prima di reagire
+
+
+
+--- Phrase: "Non ho chiuso occhio per tutta la notte, mi sento uno straccio e sono fisicamente distrutto." ---
+Score: 6
+Level: MEDIO
+Category: FATIGUE
+Indicators: [notte (0), distrutto (+4), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+
+
+--- Phrase: "La spossatezza mi sta uccidendo, non ho le forze nemmeno per alzarmi dal letto a prepararmi un caffè." ---
+Score: 10
+Level: ALTO
+Category: FATIGUE
+Indicators: [spossatezza (+4), uccidendo (+5), Negazione rilevata: forze (2)]
+
+--- Recommendations ---
+Consiglio per la stanchezza:
+  - Dormi almeno 7-8 ore
+  - Idratati regolarmente
+
+
+
+--- Phrase: "Ho perso le chiavi di casa, il telefono è scarico e mi sento completamente abbandonato dal mondo." ---
+Score: 10
+Level: ALTO
+Category: GENERIC
+Indicators: [perso (+2), casa (0), telefono (+1), abbandonato (+4), Intensificatore: completamente (+2), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per il benessere digitale:
+  - Prova a impostare dei timer di utilizzo per le app che ti distraggono di più
+  - Metti il telefono in un'altra stanza quando hai bisogno di concentrarti o riposare
+  - Sostituisci il tempo online con un'attività manuale o una breve passeggiata
+
+Consiglio per relazioni:
+  - Prendi del tempo per calmarti prima di parlare
+  - Quando ti senti pronto, prova a comunicare i tuoi sentimenti con calma
+  - Ricorda che hai persone a cui puoi rivolgerti e che si preoccupano di te
+  - Se la sensazione persiste, considera di parlare con un professionista
+
+
+
+--- Phrase: "La mia vita è un disastro, mi sento sopraffatto da tutto e non so come farcela ad andare avanti." ---
+Score: 10
+Level: ALTO
+Category: FATIGUE
+Indicators: [sopraffatto (+5), Pattern contestuale: "non so come farcela" (+4), Impatto emotivo pesato (+8)]
+
+--- Recommendations ---
+Consiglio per il senso di sopraffazione:
+  - Prendi una pausa immediata di 15-30 minuti
+  - Fai una lista delle priorità e concentrati su una cosa alla volta
+  - Ricorda che è normale sentirsi sopraffatti a volte
+  - Non esitare a chiedere aiuto se ne hai bisogno
+
+
+
+--- Phrase: "Questa pioggia ininterrotta mi mette una tristezza infinita, il freddo mi entra nelle ossa e non voglio uscire." ---
+Score: 5
+Level: MEDIO
+Category: CLIMATE
+Indicators: [pioggia (+1), freddo (+2), Impatto emotivo pesato (+2)]
+
+--- Recommendations ---
+Consiglio per il clima:
+  - Assicurati di avere indumenti asciutti a disposizione
+  - Una volta a casa, asciugati bene per evitare raffreddori
+
+
+
+--- Phrase: "L'afa di oggi è insopportabile, mi sento debole e sudato, il clima è letteralmente un inferno." ---
+Score: 4
+Level: MEDIO
+Category: CLIMATE
+Indicators: [afa (+2), clima (0), Pattern contestuale: "afa" (+2)]
+
+--- Recommendations ---
+Consiglio per il clima:
+  - Idratati regolarmente con acqua fresca (circa 2 litri al giorno)
+  - Resta in luoghi freschi, evita l'esposizione diretta al sole nelle ore più calde
+  - Indossa abiti leggeri e traspiranti
+
+
+
+--- Phrase: "Ho ricevuto una notizia bellissima, la mia giornata preferita in assoluto, mi sento invincibile!" ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [preferita (-2), Pattern contestuale: "giornata preferita" (-3), Impatto emotivo pesato (-3)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+
+
+--- Phrase: "Ho finalmente concluso quel progetto personale e mi sento benissimo, un momento perfetto." ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [progetto (+1), benissimo (-4), Pattern contestuale: "mi sento benissimo" (-4), Segnale narrativo positivo: "finalmente" (-2), Impatto emotivo pesato (-6)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+  - Ottimo lavoro nel completare i tuoi compiti!
+
+
+
+--- Phrase: "Oggi ho comprato il pane e poi sono tornato a casa guardando la televisione sul divano." ---
+Score: 0
+Level: BASSO
+Category: POSITIVE
+Indicators: [casa (0), televisione (0)]
+
+--- Recommendations ---
+Ottimo stato emotivo!
+  - Continua a mantenere questo equilibrio
+
+
+
+--- Phrase: "La scatola è sulla scrivania vicino alla finestra del salotto." ---
+Score: 0
+Level: INCERTO
+Category: UNCERTAIN
+Indicators: []
+
+--- Recommendations ---
+Non ho capito bene il tuo messaggio
+  - Prova a descrivere come ti senti usando più dettagli
+
+
